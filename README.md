@@ -2,7 +2,7 @@
 
 A small TypeScript CLI using the official OpenAI SDK to generate outreach and check the challenge's email rules before printing. It does not send email.
 
-**Implementation verified; final sample HITL and submission approval remain pending.**
+**Strict TypeScript and 195 offline tests pass.** Live copy review and service limitations are recorded below.
 
 ## Run
 
@@ -40,7 +40,7 @@ Historical same-input model probes with controlled helper responses illustrated 
 
 The complete email passes code checks for bans, ASCII/control characters, sentence length and adjacent starters. Invalid candidates receive bounded repair; exhausted repair or provider failure prints no email. Requests, input/body sizes and output tokens are bounded. Exact counting and transport policies are in the technical plan.
 
-Edit `prompts/email.json` for writing changes. The first body paragraph contains a company-named observation and a separate question to “you” or “your team”; the second contains the connected Raphie offer, separated by a blank line. Operator-capacity/compliance questions use “How much would it help…”, and partner integration uses “How do you…”. A stable company-based opening cue provides variation, with possible collisions. The live harness checks layout and question choices; these are not additional runtime hard gates or guarantees of natural copy.
+Writing instructions live in `prompts/email.json`. The reviewed structure is a company-named observation and person-directed question, followed by a separate Raphie offer paragraph. Opening cues vary by company; the live harness checks the structure, while human review decides naturalness.
 
 ## Optional claim review
 
@@ -50,23 +50,15 @@ npm start --silent -- --verify-claims
 
 Adds one bounded web-search review after drafting; it does not provide research to the writer. The selected model must support web search. Incomplete research, uncertain identity or contradicted/unresolved claims block email output. Evidence uses stderr. Code validates sentence coverage and consulted-source provenance; the model interprets evidence. This is not factual certification and can reject reasonable inferences. Default generation performs no web search; `--verify-facts` is not an alias.
 
-## Generative testing harness
+## Optional copy evaluation
 
-Deterministic tests check exact rules and failure behavior. A separate model-reader rubric checks saved copy for relevance, flow, honest pain framing, naturalness and solution fit. It returns quote-backed observations and concise simulated reactions; **human HITL determines editorial acceptance**, including disagreements with the model. Hard challenge rules still apply.
-
-```sh
-npm run evaluate
-npm run evaluate:reader -- docs/reviews/approved-layout-2026-12-05T18-58-29-624Z/results.json
-npm run evaluate:reader -- test/fixtures/reader-calibration.json
-```
-
-`evaluate` is an offline, advisory phrase/repetition rubric. `evaluate:reader` makes opt-in paid calls using `OPENAI_API_KEY`; `READER_MODEL` can select the evaluator. It saves raw reports, input snapshots, prompts/model metadata and hashes under `docs/reviews/`. Hidden-label positive/negative controls check the evaluator; missing expected concerns fail the test. One provisional style label remains unresolved and may fail calibration. Model observations do not measure authorship, actual thoughts, readership or conversion. No automatic prompt tuning or approval score is used.
+`npm run evaluate` checks an offline, advisory phrase/repetition rubric. `npm run evaluate:reader -- <saved-results.json>` makes paid model calls to review saved copy for relevance, flow and solution fit. Reports and hidden-label calibration controls are separate from production generation. Model observations surface issues; human review decides editorial acceptance. See [design rationale](docs/RATIONALE.md) for limitations.
 
 ## Verification and review
 
 Checked 2026-12-05: strict types and **195 offline tests**; cases include negative/boundary tables and the real CLI/SDK behind a network-blocking fixture. The final handoff sweep also passed a clean `npm ci` and the six offline rubric tests. Coverage is optional via `npm run coverage`, not proof of correctness.
 
-[Latest six direct/warm CLI emails](docs/reviews/approved-layout-2026-12-05T19-24-38-938Z/HITL_REVIEW.md) passed all hard rules; five followed the reviewed layout/question checks. ClearReview direct used “Would it help…” instead of the selected “How much would it help…”, so the live harness correctly exited 1. No rerun concealed that drift. All six used helper fallback; successful live-helper tailoring remains unverified. Human acceptance and disposition of the question-style failure are pending. Older cohorts are historical evidence. The [final handoff sweep](docs/FINAL_REVIEW.md) records cleanup checks and outstanding submission steps.
+[Latest six direct/warm CLI emails](docs/reviews/approved-layout-2026-12-05T19-24-38-938Z/HITL_REVIEW.md) passed all hard rules; five followed the reviewed layout/question checks. ClearReview direct used “Would it help…” instead of the selected “How much would it help…”, so the live harness correctly exited 1. All six used helper fallback. A subsequent [two-request helper check](docs/reviews/helper-check-2026-12-05.md) returned HTTP 503 for both inputs; the service reports a retired upstream model. Successful live-helper tailoring remains unverified; controlled fixtures cover the successful-response path. Human acceptance and disposition of the question-style failure are pending. Older cohorts are historical evidence. The [final handoff sweep](docs/FINAL_REVIEW.md) records cleanup checks and outstanding submission steps.
 
 `npm run test:live` creates a new paid, ten-case live batch with synthetic inputs; it is excluded from offline verification. No email is sent.
 

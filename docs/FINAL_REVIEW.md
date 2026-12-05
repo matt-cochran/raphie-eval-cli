@@ -26,23 +26,18 @@
 
 The credential scan and npm audit are bounded checks, not proof of absence of security issues. The characterization covers recorded cases, not every possible input. No paid generation was repeated for an indentation-only change. Latest live outputs therefore retain their original source hashes and human-review status; the sweep does not retroactively approve them.
 
-## Current live evidence
+## Handoff status
 
-[Six fresh direct/warm examples](reviews/approved-layout-2026-12-05T18-58-29-624Z/HITL_REVIEW.md) passed the original hard rules and reviewed structure/question checks; all used helper fallback. Successful live-helper tailoring is still unverified. [Controlled offer-lead comparisons](reviews/approved-layout-2026-12-05T18-58-29-624Z/SOLUTION_HITL.md) are separate from new generations. Human judgment determines final naturalness, honest pain and solution fit.
-
-## Before sending
-
-1. Finish the latest whole-copy HITL; record acceptance or requested edits.
-2. The user authorized the final commit and push after verification. Confirm the resulting commit on GitHub before handoff.
-3. Grant or otherwise confirm reviewer access. GitHub reports the repository PRIVATE and permission `none` for the challenge's named reviewer, agould65, at this check. No invitation or notification was sent.
-4. Confirm the actual submission deadline and reviewer tagging requirement, then authorize/send the handoff note.
-
-Repository: https://github.com/matt-cochran/raphie-eval-cli
+Implementation, tests and review evidence were pushed to main in b271bc6. This documentation follow-up is authorized for commit/push. Human acceptance of the latest copy remains pending. The repository was private and the named reviewer had no access at the last access check; confirm access before submission. No invitation, reviewer notification or submission email has been sent. Confirm the actual deadline and requested reviewer tag from OBJECTIVE.md.
 
 ## Outage regression follow-up
 
-Six real-SDK transport cases were added red-to-green: 401, 429, reset, stalled request timeout, workflow timeout and in-flight SIGINT cancellation. Strict types and all 195 offline tests passed. No runtime changes or dependencies were needed. Timer acceleration and simulated SIGINT are test-only; real network availability, remote cancellation/billing and OS signal delivery remain outside this evidence. A new live HITL pack follows separately; human acceptance remains pending.
+Six real-SDK transport cases were added red-to-green: 401, 429, reset, stalled request timeout, workflow timeout and in-flight SIGINT cancellation. Strict types and all 195 offline tests passed. No runtime changes or dependencies were needed. Timer acceleration and simulated SIGINT are test-only; real network availability, remote cancellation/billing and OS signal delivery remain outside this evidence. The latest live pack is recorded below; human acceptance remains pending.
 
 ## Latest final HITL run
 
 [Review all six emails](reviews/approved-layout-2026-12-05T19-24-38-938Z/HITL_REVIEW.md). Actual CLI/live services, unchanged source hashes: 6/6 hard-rule passes, 5/6 reviewed-structure passes, no repeated cross-company opening patterns. E07 direct used “Would it help…” rather than the human-selected “How much would it help…”. The harness exited 1; preserve this failure for human review. All six used helper fallback. No copy is human-approved, and no email was sent.
+
+## Helper availability follow-up
+
+[Two direct helper requests](reviews/helper-check-2026-12-05.md) returned HTTP 503, with responses reporting a retired upstream model. This explains these two failures; it does not establish the cause of earlier fallback warnings. No successful live-helper example was obtained. No runtime change or new infrastructure was added.
