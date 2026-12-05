@@ -1,0 +1,15 @@
+[
+  {
+    "id": "known_good_vs_bad",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "variants": {
+      "current": "ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.\n\nAt Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.",
+      "split_company": "ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.\n\nAt Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.",
+      "split_person": "How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\n\nRaphie could help agents draft those routine replies so operators get answers sooner."
+    }
+  }
+]

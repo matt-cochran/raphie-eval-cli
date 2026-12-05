@@ -1,0 +1,86 @@
+[
+  {
+    "caseId": "known_good_vs_bad",
+    "comparison": "package",
+    "reversed": false,
+    "leftCondition": "current",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I recognize the support workflow as relevant to ClearReview’s work. The proposed automation is specific and keeps human review in place.",
+      "rightReaction": "The question is relevant, and drafting routine replies could be useful. But the question makes me do a little work before the offer is clear.",
+      "leftConcern": "The claim that questions may take time to resolve when they need routing is plausible, but the supplied context doesn’t say this is a current problem.",
+      "rightConcern": "It’s not clear whether drafting replies addresses the routing or context needed to answer questions accurately.",
+      "reason": "The left connects the supplied description—“helping operator teams understand document requirements and case status”—to routine partner questions, then explains how Raphie might help while preserving human KYC and risk decisions. Its routing-delay premise is unsupported, so the invitation is not clearly earned. The right’s question is relevant, but “How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?” asks for an answer before offering help, and the offer only says agents could draft replies. Neither version establishes a specific current need, so the short-call invitation feels premature.",
+      "leftInvitationReaction": "I might consider a short call, but the email hasn’t established that this is a live issue for us.",
+      "rightInvitationReaction": "I’d want to understand how this would work before agreeing to a call.",
+      "preferred": "left",
+      "leftQuote": "At Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.",
+      "rightQuote": "How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I recognize the support workflow as relevant to ClearReview’s work. The proposed automation is specific and keeps human review in place.\",\"rightReaction\":\"The question is relevant, and drafting routine replies could be useful. But the question makes me do a little work before the offer is clear.\",\"leftConcern\":\"The claim that questions may take time to resolve when they need routing is plausible, but the supplied context doesn’t say this is a current problem.\",\"rightConcern\":\"It’s not clear whether drafting replies addresses the routing or context needed to answer questions accurately.\",\"reason\":\"The left connects the supplied description—“helping operator teams understand document requirements and case status”—to routine partner questions, then explains how Raphie might help while preserving human KYC and risk decisions. Its routing-delay premise is unsupported, so the invitation is not clearly earned. The right’s question is relevant, but “How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?” asks for an answer before offering help, and the offer only says agents could draft replies. Neither version establishes a specific current need, so the short-call invitation feels premature.\",\"leftInvitationReaction\":\"I might consider a short call, but the email hasn’t established that this is a live issue for us.\",\"rightInvitationReaction\":\"I’d want to understand how this would work before agreeing to a call.\",\"preferred\":\"left\",\"leftQuote\":\"At Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.\",\"rightQuote\":\"How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_054eaf6565416774016b145a40d5a887d28800def12365b89a",
+    "usage": {
+      "input_tokens": 584,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 358,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 942
+    }
+  },
+  {
+    "caseId": "known_good_vs_bad",
+    "comparison": "package",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "current",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I recognize the routine document-question task, and drafting replies sounds relevant. The opener is concise, though it leaves me to connect the question to the offer.",
+      "rightReaction": "I recognize the support workflow, and the offer connects context, routine partner questions, and human decision-making. It takes longer to get to the point.",
+      "leftConcern": "The question suggests this is a challenge, but doesn’t establish that answering those questions is slow or difficult.",
+      "rightConcern": "“May take time to resolve when they need routing” is a plausible but unverified pain point; the description doesn’t say partner questions are routed or delayed.",
+      "reason": "The left asks, “How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?” and offers to help agents draft those replies. The right spells out how context could help resolve routine partner questions and explicitly preserves human KYC and risk decisions. That makes the right offer more grounded in the stated workflow, though its routing-delay premise is unsupported and the extra detail adds effort. I lean right, but only slightly.",
+      "leftInvitationReaction": "I’d consider a short call if this is a current workflow priority; the copy alone doesn’t give me a strong reason to commit.",
+      "rightInvitationReaction": "I can see a clearer reason to discuss the workflow, but I’d still need to know whether the routing issue applies before agreeing to a short call.",
+      "preferred": "right",
+      "leftQuote": "Raphie could help agents draft those routine replies so operators get answers sooner.",
+      "rightQuote": "At Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I recognize the routine document-question task, and drafting replies sounds relevant. The opener is concise, though it leaves me to connect the question to the offer.\",\"rightReaction\":\"I recognize the support workflow, and the offer connects context, routine partner questions, and human decision-making. It takes longer to get to the point.\",\"leftConcern\":\"The question suggests this is a challenge, but doesn’t establish that answering those questions is slow or difficult.\",\"rightConcern\":\"“May take time to resolve when they need routing” is a plausible but unverified pain point; the description doesn’t say partner questions are routed or delayed.\",\"reason\":\"The left asks, “How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?” and offers to help agents draft those replies. The right spells out how context could help resolve routine partner questions and explicitly preserves human KYC and risk decisions. That makes the right offer more grounded in the stated workflow, though its routing-delay premise is unsupported and the extra detail adds effort. I lean right, but only slightly.\",\"leftInvitationReaction\":\"I’d consider a short call if this is a current workflow priority; the copy alone doesn’t give me a strong reason to commit.\",\"rightInvitationReaction\":\"I can see a clearer reason to discuss the workflow, but I’d still need to know whether the routing issue applies before agreeing to a short call.\",\"preferred\":\"right\",\"leftQuote\":\"Raphie could help agents draft those routine replies so operators get answers sooner.\",\"rightQuote\":\"At Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_05611fc6c9f96abb016b145a437d4887d2add12b07c984c63b",
+    "usage": {
+      "input_tokens": 584,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 480,
+      "output_tokens_details": {
+        "reasoning_tokens": 117
+      },
+      "total_tokens": 1064
+    }
+  }
+]

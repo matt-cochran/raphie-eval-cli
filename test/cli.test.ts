@@ -162,3 +162,21 @@ test('[U02] unsupported name conversion fails before network with an actionable 
   await assert.rejects(readInputs(Readable.from(['李明\nCompany\nDescription\ndirect\n']),
     new PassThrough(), new AbortController().signal), /ASCII spelling/);
 });
+
+// N01/N02/N04: real SDK transport failures must be terminal and keep stdout empty.
+for (const [mode, code, diagnostic] of [
+  ['provider-401', 1, /generation failed/i],
+  ['provider-429', 1, /generation failed/i],
+  ['connection-reset', 1, /generation failed/i],
+  ['sdk-timeout', 1, /generation failed/i],
+  ['workflow-timeout', 1, /Workflow deadline exceeded/],
+  ['sdk-cancel', 130, /Cancelled/],
+] as const) {
+  test(`[N01/N02/N04] ${mode} stops the real SDK without email or leaked payloads`, async () => {
+    const result = await cli(lines(), mode);
+    assert.equal(result.code, code, result.stderr);
+    assert.equal(result.stdout, '');
+    assert.match(result.stderr, diagnostic);
+    assert.doesNotMatch(result.stderr, /sentinel-key-sample|private|ECONNRESET/);
+  });
+}

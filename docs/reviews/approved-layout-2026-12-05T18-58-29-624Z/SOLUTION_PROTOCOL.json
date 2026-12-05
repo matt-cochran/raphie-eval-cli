@@ -1,0 +1,63 @@
+{
+  "hypothesis": "Human-approved natural solution leads may differ in conversational fit.",
+  "design": "Three contexts x three leads; same live first paragraph and same action/benefit clause within context.",
+  "comparisons": [
+    {
+      "id": "S01",
+      "sourceCase": "E01",
+      "condition": "company",
+      "lead": "Raphie could"
+    },
+    {
+      "id": "S02",
+      "sourceCase": "E01",
+      "condition": "sender",
+      "lead": "At Raphie, we could"
+    },
+    {
+      "id": "S03",
+      "sourceCase": "E01",
+      "condition": "person",
+      "lead": "Raphie could help you"
+    },
+    {
+      "id": "S04",
+      "sourceCase": "E03",
+      "condition": "company",
+      "lead": "Raphie could"
+    },
+    {
+      "id": "S05",
+      "sourceCase": "E03",
+      "condition": "sender",
+      "lead": "At Raphie, we could"
+    },
+    {
+      "id": "S06",
+      "sourceCase": "E03",
+      "condition": "person",
+      "lead": "Raphie could help you"
+    },
+    {
+      "id": "S07",
+      "sourceCase": "E07",
+      "condition": "company",
+      "lead": "Raphie could"
+    },
+    {
+      "id": "S08",
+      "sourceCase": "E07",
+      "condition": "sender",
+      "lead": "At Raphie, we could"
+    },
+    {
+      "id": "S09",
+      "sourceCase": "E07",
+      "condition": "person",
+      "lead": "Raphie could help you"
+    }
+  ],
+  "decision": "No model approval or automatic winner. Retain evidence for human choice.",
+  "origin": "Nine controlled edits, not nine live generations.",
+  "sourceResultsSha256": "c4f9d44a511b871dc8e1ed1f36b7e0e4b967e03f14acc776000e74e43d1f6de0"
+}

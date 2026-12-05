@@ -1,0 +1,86 @@
+[
+  {
+    "caseId": "known_good_vs_bad",
+    "comparison": "package",
+    "reversed": false,
+    "leftCondition": "current",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I can see the connection between our document and case-status context and routine partner questions. The offer sounds relevant, though the suggestion that questions may take time to resolve is an assumption.",
+      "rightReaction": "The question is easy to answer and relevant to document questions and reviewer boundaries. The offer feels like a plausible way to help with those replies.",
+      "leftConcern": "“May take time to resolve when they need routing” suggests a bottleneck not established in the company description. I’d want to know what workflow Raphie would automate.",
+      "rightConcern": "It asks how we handle these questions without implying that we handle them poorly. The proposed drafting help is clear, though it says less about what context agents would use.",
+      "reason": "Both versions address routine document questions while preserving human KYC decisions. The left says ClearReview helps teams understand document requirements and case status, then assumes partner questions may take time when routing is needed. The right asks how routine document questions are answered and offers to help agents draft replies. That question and offer form a natural connection without asserting an unprovided problem. I slightly prefer the right; either could earn a short call, but the invitation is not enough on its own to establish willingness.",
+      "leftInvitationReaction": "I might consider a short call if the workflow automation is relevant, but I’d want to clarify the assumed delay first.",
+      "rightInvitationReaction": "I could consider a short call to discuss whether drafting routine replies would help; the relevant question alone doesn’t mean I’d agree.",
+      "preferred": "right",
+      "leftQuote": "ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.",
+      "rightQuote": "How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I can see the connection between our document and case-status context and routine partner questions. The offer sounds relevant, though the suggestion that questions may take time to resolve is an assumption.\",\"rightReaction\":\"The question is easy to answer and relevant to document questions and reviewer boundaries. The offer feels like a plausible way to help with those replies.\",\"leftConcern\":\"“May take time to resolve when they need routing” suggests a bottleneck not established in the company description. I’d want to know what workflow Raphie would automate.\",\"rightConcern\":\"It asks how we handle these questions without implying that we handle them poorly. The proposed drafting help is clear, though it says less about what context agents would use.\",\"reason\":\"Both versions address routine document questions while preserving human KYC decisions. The left says ClearReview helps teams understand document requirements and case status, then assumes partner questions may take time when routing is needed. The right asks how routine document questions are answered and offers to help agents draft replies. That question and offer form a natural connection without asserting an unprovided problem. I slightly prefer the right; either could earn a short call, but the invitation is not enough on its own to establish willingness.\",\"leftInvitationReaction\":\"I might consider a short call if the workflow automation is relevant, but I’d want to clarify the assumed delay first.\",\"rightInvitationReaction\":\"I could consider a short call to discuss whether drafting routine replies would help; the relevant question alone doesn’t mean I’d agree.\",\"preferred\":\"right\",\"leftQuote\":\"ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.\",\"rightQuote\":\"How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0daa7b3934ae173a016b145b0a624887d287d5cb0b237d3b77",
+    "usage": {
+      "input_tokens": 698,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 379,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1077
+    }
+  },
+  {
+    "caseId": "known_good_vs_bad",
+    "comparison": "package",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "current",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I understand the question and the proposed help quickly. It feels relevant, though I’m not sure what you’d like me to discuss beyond the question itself.",
+      "rightReaction": "This connects partner questions to a support workflow and makes the proposed help clearer. The opening assumes routing may slow answers, which I can’t confirm from the description.",
+      "leftConcern": "“How does ClearReview Systems answer routine document questions” asks about a relevant task without claiming we handle it poorly. The offer is brief, but “so operators get answers sooner” is an unsubstantiated outcome claim.",
+      "rightConcern": "The description says we help teams understand requirements and case status; it doesn’t say partner questions need routing or take time to resolve. “We could” qualifies the proposal, but “resolve…faster” still claims an outcome without support.",
+      "reason": "Both are relevant to the supplied work and leave KYC and risk decisions with human reviewers. The left’s question and offer are easy to follow, but its call invitation is less earned because it doesn’t explain what the call would explore. The right gives a clearer task-to-offer connection, though it adds an unsupported bottleneck and outcome claim. I can recognize the relevance without assuming either problem or a reason to take a call.",
+      "leftInvitationReaction": "I can see why a call might follow, but the question doesn’t give me a clear discussion topic.",
+      "rightInvitationReaction": "I understand the workflow you want to discuss, but the routing premise makes me cautious about the invitation.",
+      "preferred": "uncertain",
+      "leftQuote": "How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?",
+      "rightQuote": "ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I understand the question and the proposed help quickly. It feels relevant, though I’m not sure what you’d like me to discuss beyond the question itself.\",\"rightReaction\":\"This connects partner questions to a support workflow and makes the proposed help clearer. The opening assumes routing may slow answers, which I can’t confirm from the description.\",\"leftConcern\":\"“How does ClearReview Systems answer routine document questions” asks about a relevant task without claiming we handle it poorly. The offer is brief, but “so operators get answers sooner” is an unsubstantiated outcome claim.\",\"rightConcern\":\"The description says we help teams understand requirements and case status; it doesn’t say partner questions need routing or take time to resolve. “We could” qualifies the proposal, but “resolve…faster” still claims an outcome without support.\",\"reason\":\"Both are relevant to the supplied work and leave KYC and risk decisions with human reviewers. The left’s question and offer are easy to follow, but its call invitation is less earned because it doesn’t explain what the call would explore. The right gives a clearer task-to-offer connection, though it adds an unsupported bottleneck and outcome claim. I can recognize the relevance without assuming either problem or a reason to take a call.\",\"leftInvitationReaction\":\"I can see why a call might follow, but the question doesn’t give me a clear discussion topic.\",\"rightInvitationReaction\":\"I understand the workflow you want to discuss, but the routing premise makes me cautious about the invitation.\",\"preferred\":\"uncertain\",\"leftQuote\":\"How does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\",\"rightQuote\":\"ClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_009a4676718aff40016b145b0d650c87d2832d1ee801f82422",
+    "usage": {
+      "input_tokens": 698,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 383,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1081
+    }
+  }
+]

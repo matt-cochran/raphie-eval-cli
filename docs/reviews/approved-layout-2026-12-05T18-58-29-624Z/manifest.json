@@ -1,0 +1,38 @@
+{
+  "status": "human-authorized structure integrated; fresh content awaits HITL",
+  "evaluationRunnerSha256": "8e50b568a9d7c4bced1137da9cbd8480a04ef2adf5adacbe3e54ead676897992",
+  "startedAt": "2026-12-05T18:58:29.624Z",
+  "finishedAt": "2026-12-05T18:59:11.024Z",
+  "reviewedStructurePasses": 6,
+  "repeatedOpeningPatterns": [],
+  "requestedModel": "gpt-6-luna",
+  "resolvedModelSnapshot": "not exposed by CLI",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "execution": "actual CLI + live helper + live OpenAI; no transport fixtures; default mode (not --verify-claims)",
+  "sourceHashes": {
+    "src/cli.ts": "1e2f144b18b0814fd7db517c88b51b3457cfb4b1548a7187b8e9e1d5582a91d0",
+    "src/company-analysis.ts": "5acade5465a4080b4de6ac8eceb5dbe4a6763af7e448349e399609b5ad3ae05f",
+    "src/email.ts": "90cca10b26d33e11463cf1bf1751c45baec08f72f2908b6b968c00a2d4fa53af",
+    "src/email-rules.ts": "f0722e8b678bec117d95550c73a0385521d53ab30ac89a33a7dfb72358c09385",
+    "src/claim-verification.ts": "0a313d623b77b8af86add078922ec8d37321e693ebc1685c4135e911bf9c57bc",
+    "prompts/email.json": "adfb46bfa0bd5934c62fc841e663d06e73fe3c607d8589065c8e69dcb772d9a2",
+    "package.json": "61a80c0be2947876a0a85ce66dbfc3248bac9cdf31aba439430fdb385a96028e",
+    "package-lock.json": "8c82b8ea273a836362c6e9a4e331a2bd7ca7846bbd50b222b46983b867a05bbd",
+    "tsconfig.json": "0da48d02083e2570c33de37967cfd52bbd7330ce0fa0e14bfbe8adb366d46782",
+    "test/live-generation.ts": "22ceb830f9471f47dec74b6bb569341bf3a8e2437f9a3ee07eab38b56a09a495",
+    "test/fixtures/live-cases.ts": "acf8f51d35a6581729a2f592b691b3ec7e929cc86a71b3d610212a28f04971ec",
+    "test/fixtures/copy-review.ts": "415b92bec461d3b1389dc46ce6517da8ae62ceaadcf4d46fa77a162d7812857e"
+  },
+  "sourceChangedDuringRun": false,
+  "resultsSha256": "c4f9d44a511b871dc8e1ed1f36b7e0e4b967e03f14acc776000e74e43d1f6de0",
+  "cases": 6,
+  "mechanicalPasses": 6,
+  "fallbackWarnings": 6,
+  "limitations": [
+    "Six selected direct/warm cases are not a statistical benchmark.",
+    "No provider token/cost or generation-attempt counts are exposed by CLI.",
+    "Fallback successes do not establish successful live-helper tailoring.",
+    "Mechanical recheck reuses the app validator; it is not an independent semantic judgment."
+  ]
+}

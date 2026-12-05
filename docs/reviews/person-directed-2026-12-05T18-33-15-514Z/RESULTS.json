@@ -1,0 +1,506 @@
+[
+  {
+    "caseId": "E01",
+    "comparison": "package",
+    "reversed": false,
+    "leftCondition": "current",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I see the connection between withdrawal questions and game-day coverage, and the automation offer is on-task.",
+      "rightReaction": "The direct question makes the topic easy to understand, and the same-task automation offer is relevant.",
+      "leftConcern": "“I was curious how” reads as an indirect question, so I’m not quite sure what response is expected.",
+      "rightConcern": "The opening repeats context before asking the question; “while looking into” also sounds like research beyond the supplied context.",
+      "reason": "The company description explicitly mentions high withdrawal volume and game-day support spikes, so both versions address relevant work. The right’s direct question is clearer, but its extra observation adds little; neither establishes a specific problem beyond the supplied context. The offer fits the withdrawal task, though the short-call invitation alone gives me limited reason to commit.",
+      "leftInvitationReaction": "I’d consider a short call if it focused on routine withdrawal replies, but the copy hasn’t given me a strong reason to schedule one.",
+      "rightInvitationReaction": "I understand what the call would concern, but I’m not yet persuaded it would be useful enough to book.",
+      "preferred": "right",
+      "leftQuote": "I was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.",
+      "rightQuote": "While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I see the connection between withdrawal questions and game-day coverage, and the automation offer is on-task.\",\"rightReaction\":\"The direct question makes the topic easy to understand, and the same-task automation offer is relevant.\",\"leftConcern\":\"“I was curious how” reads as an indirect question, so I’m not quite sure what response is expected.\",\"rightConcern\":\"The opening repeats context before asking the question; “while looking into” also sounds like research beyond the supplied context.\",\"reason\":\"The company description explicitly mentions high withdrawal volume and game-day support spikes, so both versions address relevant work. The right’s direct question is clearer, but its extra observation adds little; neither establishes a specific problem beyond the supplied context. The offer fits the withdrawal task, though the short-call invitation alone gives me limited reason to commit.\",\"leftInvitationReaction\":\"I’d consider a short call if it focused on routine withdrawal replies, but the copy hasn’t given me a strong reason to schedule one.\",\"rightInvitationReaction\":\"I understand what the call would concern, but I’m not yet persuaded it would be useful enough to book.\",\"preferred\":\"right\",\"leftQuote\":\"I was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.\",\"rightQuote\":\"While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0280c1cfdb8f5c4f016b1458ec023487d29c69bda153101d92",
+    "usage": {
+      "input_tokens": 590,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 623,
+      "output_tokens_details": {
+        "reasoning_tokens": 321
+      },
+      "total_tokens": 1213
+    }
+  },
+  {
+    "caseId": "E01",
+    "comparison": "package",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "current",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I can see the connection between withdrawal questions and game-day spikes, and the question is easy to follow.",
+      "rightReaction": "This gets to the same operational question more directly, though “keeping agents available” assumes that availability is a concern.",
+      "leftConcern": "“I noticed” is a useful, specific observation, but the wording is slightly long and asks me to connect two parts of the support workload.",
+      "rightConcern": "The question is concise, but high-volume withdrawals and game-day support may coincide; the copy doesn’t establish that they do or that agent availability is a problem.",
+      "reason": "Both versions draw on the supplied description: “high withdrawal volume” and “game-day support spikes.” The left explicitly links them; the right is more concise but adds an unverified concern about keeping agents available. Both offer to automate “routine withdrawal replies,” a relevant same-task proposal, but neither explains enough about the call to make it an especially compelling next step.",
+      "leftInvitationReaction": "I’d consider a short call if I wanted to explore the proposed automation, but the invitation alone gives me little reason to accept.",
+      "rightInvitationReaction": "Same here: the offer is relevant, but I’m not yet convinced a call is worthwhile.",
+      "preferred": "left",
+      "leftQuote": "While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work.",
+      "rightQuote": "I was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I can see the connection between withdrawal questions and game-day spikes, and the question is easy to follow.\",\"rightReaction\":\"This gets to the same operational question more directly, though “keeping agents available” assumes that availability is a concern.\",\"leftConcern\":\"“I noticed” is a useful, specific observation, but the wording is slightly long and asks me to connect two parts of the support workload.\",\"rightConcern\":\"The question is concise, but high-volume withdrawals and game-day support may coincide; the copy doesn’t establish that they do or that agent availability is a problem.\",\"reason\":\"Both versions draw on the supplied description: “high withdrawal volume” and “game-day support spikes.” The left explicitly links them; the right is more concise but adds an unverified concern about keeping agents available. Both offer to automate “routine withdrawal replies,” a relevant same-task proposal, but neither explains enough about the call to make it an especially compelling next step.\",\"leftInvitationReaction\":\"I’d consider a short call if I wanted to explore the proposed automation, but the invitation alone gives me little reason to accept.\",\"rightInvitationReaction\":\"Same here: the offer is relevant, but I’m not yet convinced a call is worthwhile.\",\"preferred\":\"left\",\"leftQuote\":\"While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work.\",\"rightQuote\":\"I was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0b01be26922d0363016b1458f0c9c887d29aab16203f083073",
+    "usage": {
+      "input_tokens": 590,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 322,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 912
+    }
+  },
+  {
+    "caseId": "E01",
+    "comparison": "subject",
+    "reversed": false,
+    "leftCondition": "split_company",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "The withdrawal and game-day reference feels relevant. Repeating the company name in the question sounds a little stiff.",
+      "rightReaction": "The same reference feels relevant, and the question flows more naturally without repeating the company name.",
+      "leftConcern": "The question combines withdrawal handling and game-day support, which may take more effort to answer. The offer is specific to routine withdrawal replies.",
+      "rightConcern": "The combined question may still take effort to answer, but the offer is specific to routine withdrawal replies.",
+      "reason": "The company description supports high withdrawal volume and game-day support spikes, so the observation is grounded. Both versions ask about the same work and make the same offer; the right version reads more naturally while preserving the point. The offer is relevant, but nothing here establishes that routine replies are a current pain or that a call is warranted.",
+      "leftInvitationReaction": "I recognize the support topic, but I’m not yet sure a short call would be useful.",
+      "rightInvitationReaction": "I recognize the support topic, but I’m not yet sure a short call would be useful.",
+      "preferred": "right",
+      "leftQuote": "How does Riverline Sportsbook handle withdrawal questions during busy periods while keeping up with game-day support?",
+      "rightQuote": "How do you handle withdrawal questions during busy periods while keeping up with game-day support?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"The withdrawal and game-day reference feels relevant. Repeating the company name in the question sounds a little stiff.\",\"rightReaction\":\"The same reference feels relevant, and the question flows more naturally without repeating the company name.\",\"leftConcern\":\"The question combines withdrawal handling and game-day support, which may take more effort to answer. The offer is specific to routine withdrawal replies.\",\"rightConcern\":\"The combined question may still take effort to answer, but the offer is specific to routine withdrawal replies.\",\"reason\":\"The company description supports high withdrawal volume and game-day support spikes, so the observation is grounded. Both versions ask about the same work and make the same offer; the right version reads more naturally while preserving the point. The offer is relevant, but nothing here establishes that routine replies are a current pain or that a call is warranted.\",\"leftInvitationReaction\":\"I recognize the support topic, but I’m not yet sure a short call would be useful.\",\"rightInvitationReaction\":\"I recognize the support topic, but I’m not yet sure a short call would be useful.\",\"preferred\":\"right\",\"leftQuote\":\"How does Riverline Sportsbook handle withdrawal questions during busy periods while keeping up with game-day support?\",\"rightQuote\":\"How do you handle withdrawal questions during busy periods while keeping up with game-day support?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_00d0119ebcacabd4016b1458f2f08c87d2b51ac9c64adf7127",
+    "usage": {
+      "input_tokens": 627,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 283,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 910
+    }
+  },
+  {
+    "caseId": "E01",
+    "comparison": "subject",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "split_company",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I’d find the question about handling withdrawal queries during busy periods relevant and easy to follow.",
+      "rightReaction": "I’d understand the question, but asking how “Riverline Sportsbook” handles its own support sounds less conversational.",
+      "leftConcern": "The short-call invitation is generic, so I’m not sure I’d take it based on this message alone.",
+      "rightConcern": "The offer is relevant, but the company-name phrasing makes the message feel a little less natural; the call invitation still doesn’t give me much reason to accept.",
+      "reason": "Both versions connect the supplied context—“high withdrawal volume” and “game-day support spikes”—to the same-task offer to automate routine withdrawal replies. The left asks directly, “How do you handle withdrawal questions,” while the right asks, “How does Riverline Sportsbook handle” them, which feels stiffer. The invitation follows the offer, but neither version gives a specific reason to book a call.",
+      "leftInvitationReaction": "I’d consider the call, but the invitation alone doesn’t persuade me to accept.",
+      "rightInvitationReaction": "I’d be similarly unsure about accepting the call invitation.",
+      "preferred": "left",
+      "leftQuote": "How do you handle withdrawal questions during busy periods while keeping up with game-day support?",
+      "rightQuote": "How does Riverline Sportsbook handle withdrawal questions during busy periods while keeping up with game-day support?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I’d find the question about handling withdrawal queries during busy periods relevant and easy to follow.\",\"rightReaction\":\"I’d understand the question, but asking how “Riverline Sportsbook” handles its own support sounds less conversational.\",\"leftConcern\":\"The short-call invitation is generic, so I’m not sure I’d take it based on this message alone.\",\"rightConcern\":\"The offer is relevant, but the company-name phrasing makes the message feel a little less natural; the call invitation still doesn’t give me much reason to accept.\",\"reason\":\"Both versions connect the supplied context—“high withdrawal volume” and “game-day support spikes”—to the same-task offer to automate routine withdrawal replies. The left asks directly, “How do you handle withdrawal questions,” while the right asks, “How does Riverline Sportsbook handle” them, which feels stiffer. The invitation follows the offer, but neither version gives a specific reason to book a call.\",\"leftInvitationReaction\":\"I’d consider the call, but the invitation alone doesn’t persuade me to accept.\",\"rightInvitationReaction\":\"I’d be similarly unsure about accepting the call invitation.\",\"preferred\":\"left\",\"leftQuote\":\"How do you handle withdrawal questions during busy periods while keeping up with game-day support?\",\"rightQuote\":\"How does Riverline Sportsbook handle withdrawal questions during busy periods while keeping up with game-day support?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0da3622f210d6d5e016b1458f4c33487d2902bf88aa559a308",
+    "usage": {
+      "input_tokens": 627,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 425,
+      "output_tokens_details": {
+        "reasoning_tokens": 125
+      },
+      "total_tokens": 1052
+    }
+  },
+  {
+    "caseId": "E03",
+    "comparison": "package",
+    "reversed": false,
+    "leftCondition": "current",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I understand the connection between routine queries and preserving time for complex issues, though I don’t know whether that is a concern here.",
+      "rightReaction": "The distinction between partner and player support matches the company context. The question is concrete, but assumes replies are drafted from scratch.",
+      "leftConcern": "“Without pulling time from more complex issues” raises a plausible support trade-off, but it isn’t established in the context.",
+      "rightConcern": "“Rather than player support” is accurate but spends words restating the context; “without drafting each reply from scratch” assumes a specific workflow.",
+      "reason": "Both offer to automate the same task and make the same speed and repeat-ticket claims. The left version raises a plausible, unverified pain; the right version is more specific but also assumes manual drafting. Neither gives enough evidence to prefer one. The short-call invitation asks for a conversation without offering a distinct reason to take it.",
+      "leftInvitationReaction": "I’m not sure a short call is worthwhile based on this message alone.",
+      "rightInvitationReaction": "I’d want more context before agreeing to a short call.",
+      "preferred": "tie",
+      "leftQuote": "Could routine queries be resolved faster without pulling time from more complex issues?",
+      "rightQuote": "How do you answer routine partner integration questions without drafting each reply from scratch?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I understand the connection between routine queries and preserving time for complex issues, though I don’t know whether that is a concern here.\",\"rightReaction\":\"The distinction between partner and player support matches the company context. The question is concrete, but assumes replies are drafted from scratch.\",\"leftConcern\":\"“Without pulling time from more complex issues” raises a plausible support trade-off, but it isn’t established in the context.\",\"rightConcern\":\"“Rather than player support” is accurate but spends words restating the context; “without drafting each reply from scratch” assumes a specific workflow.\",\"reason\":\"Both offer to automate the same task and make the same speed and repeat-ticket claims. The left version raises a plausible, unverified pain; the right version is more specific but also assumes manual drafting. Neither gives enough evidence to prefer one. The short-call invitation asks for a conversation without offering a distinct reason to take it.\",\"leftInvitationReaction\":\"I’m not sure a short call is worthwhile based on this message alone.\",\"rightInvitationReaction\":\"I’d want more context before agreeing to a short call.\",\"preferred\":\"tie\",\"leftQuote\":\"Could routine queries be resolved faster without pulling time from more complex issues?\",\"rightQuote\":\"How do you answer routine partner integration questions without drafting each reply from scratch?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0b99c28f6a9db6b7016b1458f7d1a887d2accd5c9ad7537ecd",
+    "usage": {
+      "input_tokens": 605,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 281,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 886
+    }
+  },
+  {
+    "caseId": "E03",
+    "comparison": "package",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "current",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I see the link to partner integration, and the question about drafting routine replies is concrete. I’m not sure that describes our current process, though.",
+      "rightReaction": "The question is easy to follow, but I don’t know whether routine queries are taking time from more complex issues.",
+      "leftConcern": "“Without drafting each reply from scratch” assumes a workflow the supplied context doesn’t establish. The contrast with player support is accurate to the context but may be unnecessary.",
+      "rightConcern": "“Pulling time from more complex issues” introduces a support burden not established by the context.",
+      "reason": "The left asks a more specific question about the same task the offer addresses: “How do you answer routine partner integration questions without drafting each reply from scratch?” The right also raises a relevant efficiency goal, but its “more complex issues” premise is unsupported. Both offer to automate routine replies to partner integration questions, so the left earns the short-call invitation slightly more directly, though its workflow assumption remains a concern.",
+      "leftInvitationReaction": "I might take a short call if this is a real issue for us; the email hasn’t established that we draft each reply from scratch.",
+      "rightInvitationReaction": "I might take a short call if this is a real issue for us; the email hasn’t established that complex issues are losing time.",
+      "preferred": "left",
+      "leftQuote": "How do you answer routine partner integration questions without drafting each reply from scratch?",
+      "rightQuote": "Could routine queries be resolved faster without pulling time from more complex issues?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I see the link to partner integration, and the question about drafting routine replies is concrete. I’m not sure that describes our current process, though.\",\"rightReaction\":\"The question is easy to follow, but I don’t know whether routine queries are taking time from more complex issues.\",\"leftConcern\":\"“Without drafting each reply from scratch” assumes a workflow the supplied context doesn’t establish. The contrast with player support is accurate to the context but may be unnecessary.\",\"rightConcern\":\"“Pulling time from more complex issues” introduces a support burden not established by the context.\",\"reason\":\"The left asks a more specific question about the same task the offer addresses: “How do you answer routine partner integration questions without drafting each reply from scratch?” The right also raises a relevant efficiency goal, but its “more complex issues” premise is unsupported. Both offer to automate routine replies to partner integration questions, so the left earns the short-call invitation slightly more directly, though its workflow assumption remains a concern.\",\"leftInvitationReaction\":\"I might take a short call if this is a real issue for us; the email hasn’t established that we draft each reply from scratch.\",\"rightInvitationReaction\":\"I might take a short call if this is a real issue for us; the email hasn’t established that complex issues are losing time.\",\"preferred\":\"left\",\"leftQuote\":\"How do you answer routine partner integration questions without drafting each reply from scratch?\",\"rightQuote\":\"Could routine queries be resolved faster without pulling time from more complex issues?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_04e5ef54b5831b1d016b1458f9da2887d29d3e96e6d563ba2c",
+    "usage": {
+      "input_tokens": 605,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 614,
+      "output_tokens_details": {
+        "reasoning_tokens": 286
+      },
+      "total_tokens": 1219
+    }
+  },
+  {
+    "caseId": "E03",
+    "comparison": "subject",
+    "reversed": false,
+    "leftCondition": "split_company",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "The question is relevant to partner integration work, and the proposed automation addresses that same task. The company-name phrasing feels a little formal.",
+      "rightReaction": "The question is relevant to partner integration work, and the proposed automation addresses that same task. The direct phrasing flows more naturally to me.",
+      "leftConcern": "The opening contrast with player support is relevant context, but it takes space before the actual question.",
+      "rightConcern": "The opening contrast with player support is relevant context, but it takes space before the actual question.",
+      "reason": "Both versions identify the same relevant goal and make the same-task offer: “Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.” The second-person wording is somewhat more conversational, but that small difference does not establish a meaningful overall advantage.",
+      "leftInvitationReaction": "The offer gives a concrete reason for a short call, though I can't tell from this message alone whether I'd accept.",
+      "rightInvitationReaction": "The offer gives a concrete reason for a short call, though I can't tell from this message alone whether I'd accept.",
+      "preferred": "tie",
+      "leftQuote": "Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.",
+      "rightQuote": "Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"The question is relevant to partner integration work, and the proposed automation addresses that same task. The company-name phrasing feels a little formal.\",\"rightReaction\":\"The question is relevant to partner integration work, and the proposed automation addresses that same task. The direct phrasing flows more naturally to me.\",\"leftConcern\":\"The opening contrast with player support is relevant context, but it takes space before the actual question.\",\"rightConcern\":\"The opening contrast with player support is relevant context, but it takes space before the actual question.\",\"reason\":\"Both versions identify the same relevant goal and make the same-task offer: “Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.” The second-person wording is somewhat more conversational, but that small difference does not establish a meaningful overall advantage.\",\"leftInvitationReaction\":\"The offer gives a concrete reason for a short call, though I can't tell from this message alone whether I'd accept.\",\"rightInvitationReaction\":\"The offer gives a concrete reason for a short call, though I can't tell from this message alone whether I'd accept.\",\"preferred\":\"tie\",\"leftQuote\":\"Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.\",\"rightQuote\":\"Raphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0e163b05c25410a3016b1458fe1d5887d281c614355f5264a9",
+    "usage": {
+      "input_tokens": 609,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 445,
+      "output_tokens_details": {
+        "reasoning_tokens": 151
+      },
+      "total_tokens": 1054
+    }
+  },
+  {
+    "caseId": "E03",
+    "comparison": "subject",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "split_company",
+    "status": "complete",
+    "report": {
+      "leftReaction": "The question about routine partner integration replies is relevant to the work described, and the offer addresses that same task.",
+      "rightReaction": "The message is relevant, but asking how Platform Works handles replies feels a little less conversational than asking me directly.",
+      "leftConcern": "I don’t know that replies are currently drafted from scratch; the question assumes that may be an issue.",
+      "rightConcern": "I have the same concern that the question assumes replies are drafted from scratch.",
+      "reason": "The supplied description says Platform Works answers partner integration questions, so both versions address a relevant task. The question and offer both focus on those replies, but neither has evidence that drafting from scratch or repeat tickets are problems. The direct “How do you answer” feels more natural than “How does Platform Works answer” after the opening; the short-call invitation is generic, so my interest in the topic doesn’t establish willingness to take a call.",
+      "leftInvitationReaction": "I might consider a short call, but the message hasn’t given me a specific reason to agree.",
+      "rightInvitationReaction": "I’m not persuaded to take a call based on this message alone.",
+      "preferred": "left",
+      "leftQuote": "How do you answer routine partner integration questions without drafting each reply from scratch?",
+      "rightQuote": "How does Platform Works answer routine partner integration questions without drafting each reply from scratch?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"The question about routine partner integration replies is relevant to the work described, and the offer addresses that same task.\",\"rightReaction\":\"The message is relevant, but asking how Platform Works handles replies feels a little less conversational than asking me directly.\",\"leftConcern\":\"I don’t know that replies are currently drafted from scratch; the question assumes that may be an issue.\",\"rightConcern\":\"I have the same concern that the question assumes replies are drafted from scratch.\",\"reason\":\"The supplied description says Platform Works answers partner integration questions, so both versions address a relevant task. The question and offer both focus on those replies, but neither has evidence that drafting from scratch or repeat tickets are problems. The direct “How do you answer” feels more natural than “How does Platform Works answer” after the opening; the short-call invitation is generic, so my interest in the topic doesn’t establish willingness to take a call.\",\"leftInvitationReaction\":\"I might consider a short call, but the message hasn’t given me a specific reason to agree.\",\"rightInvitationReaction\":\"I’m not persuaded to take a call based on this message alone.\",\"preferred\":\"left\",\"leftQuote\":\"How do you answer routine partner integration questions without drafting each reply from scratch?\",\"rightQuote\":\"How does Platform Works answer routine partner integration questions without drafting each reply from scratch?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0bffe9a68745e281016b14590125bc87d2a513626ccf5a5d59",
+    "usage": {
+      "input_tokens": 609,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 419,
+      "output_tokens_details": {
+        "reasoning_tokens": 129
+      },
+      "total_tokens": 1028
+    }
+  },
+  {
+    "caseId": "E07",
+    "comparison": "package",
+    "reversed": false,
+    "leftCondition": "current",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I can see the connection to operator support, and the wording is straightforward. It asks how the work is handled, then explains what Raphie could do.",
+      "rightReaction": "The observation about document guidance and human decisions is relevant, but the follow-up question largely repeats it and takes more effort to read.",
+      "leftConcern": "The note assumes timely answers and repeat tickets are priorities; the company context doesn’t establish that. The short-call invitation still feels like a commitment before I know whether the offer fits.",
+      "rightConcern": "“I noticed” is plausible, but the supplied context doesn’t say the writer reviewed a website. The extra question doesn’t resolve that uncertainty or make the call invitation more compelling.",
+      "reason": "The left is more direct and covers the same support task with less repetition. Both versions connect Raphie to routine replies about document questions and case status while reserving KYC and risk decisions for human reviewers. Neither establishes that response speed or repeat tickets are a current pain, so the short-call invitation is only weakly earned. The left’s exact sentence, “I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions,” is relevant but includes an unverified assumption about timeliness.",
+      "leftInvitationReaction": "I understand why a call might follow, but I’d want to know this addresses a real need before agreeing.",
+      "rightInvitationReaction": "The repeated question doesn’t give me additional reason to take a call; I’d want clearer evidence of the fit first.",
+      "preferred": "left",
+      "leftQuote": "I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.",
+      "rightQuote": "While looking into ClearReview Systems, I noticed document guidance sits alongside human KYC and risk decisions.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I can see the connection to operator support, and the wording is straightforward. It asks how the work is handled, then explains what Raphie could do.\",\"rightReaction\":\"The observation about document guidance and human decisions is relevant, but the follow-up question largely repeats it and takes more effort to read.\",\"leftConcern\":\"The note assumes timely answers and repeat tickets are priorities; the company context doesn’t establish that. The short-call invitation still feels like a commitment before I know whether the offer fits.\",\"rightConcern\":\"“I noticed” is plausible, but the supplied context doesn’t say the writer reviewed a website. The extra question doesn’t resolve that uncertainty or make the call invitation more compelling.\",\"reason\":\"The left is more direct and covers the same support task with less repetition. Both versions connect Raphie to routine replies about document questions and case status while reserving KYC and risk decisions for human reviewers. Neither establishes that response speed or repeat tickets are a current pain, so the short-call invitation is only weakly earned. The left’s exact sentence, “I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions,” is relevant but includes an unverified assumption about timeliness.\",\"leftInvitationReaction\":\"I understand why a call might follow, but I’d want to know this addresses a real need before agreeing.\",\"rightInvitationReaction\":\"The repeated question doesn’t give me additional reason to take a call; I’d want clearer evidence of the fit first.\",\"preferred\":\"left\",\"leftQuote\":\"I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.\",\"rightQuote\":\"While looking into ClearReview Systems, I noticed document guidance sits alongside human KYC and risk decisions.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0db43eb8ed2493b7016b145903ef1887d2a92d73cd15a72874",
+    "usage": {
+      "input_tokens": 668,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 396,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1064
+    }
+  },
+  {
+    "caseId": "E07",
+    "comparison": "package",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "current",
+    "status": "complete",
+    "report": {
+      "leftReaction": "I recognize the connection between document questions and keeping reviewers focused, but the repeated KYC-and-risk phrase makes this feel a little awkward.",
+      "rightReaction": "This connects document requirements and case status to the reviewer focus described in the company context, and the offer follows that point naturally.",
+      "leftConcern": "The opening only mentions document questions, while the offer’s “those topics” is less clear about what it covers. The promise of faster resolution and fewer tickets is possible, but not established here.",
+      "rightConcern": "The sentence is long, and faster resolutions and fewer repeat tickets are potential benefits rather than demonstrated outcomes.",
+      "reason": "The company description explicitly names document requirements, case status, and human KYC and risk decisions. The right version covers those topics in one coherent setup; the left repeats “KYC and risk decisions” and focuses its question on document questions alone. The same-task support offer is relevant in both, though its outcome claims are unsubstantiated.",
+      "leftInvitationReaction": "I could consider a short call, but this version’s repetition makes the reason for one less clear.",
+      "rightInvitationReaction": "I might consider a short call to discuss the relevant support task, though the invitation alone does not make me willing to schedule one.",
+      "preferred": "right",
+      "leftQuote": "How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?",
+      "rightQuote": "I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"I recognize the connection between document questions and keeping reviewers focused, but the repeated KYC-and-risk phrase makes this feel a little awkward.\",\"rightReaction\":\"This connects document requirements and case status to the reviewer focus described in the company context, and the offer follows that point naturally.\",\"leftConcern\":\"The opening only mentions document questions, while the offer’s “those topics” is less clear about what it covers. The promise of faster resolution and fewer tickets is possible, but not established here.\",\"rightConcern\":\"The sentence is long, and faster resolutions and fewer repeat tickets are potential benefits rather than demonstrated outcomes.\",\"reason\":\"The company description explicitly names document requirements, case status, and human KYC and risk decisions. The right version covers those topics in one coherent setup; the left repeats “KYC and risk decisions” and focuses its question on document questions alone. The same-task support offer is relevant in both, though its outcome claims are unsubstantiated.\",\"leftInvitationReaction\":\"I could consider a short call, but this version’s repetition makes the reason for one less clear.\",\"rightInvitationReaction\":\"I might consider a short call to discuss the relevant support task, though the invitation alone does not make me willing to schedule one.\",\"preferred\":\"right\",\"leftQuote\":\"How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?\",\"rightQuote\":\"I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0d3458be03c21b36016b145906873887d29d0a1191c5eafdb9",
+    "usage": {
+      "input_tokens": 668,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 486,
+      "output_tokens_details": {
+        "reasoning_tokens": 151
+      },
+      "total_tokens": 1154
+    }
+  },
+  {
+    "caseId": "E07",
+    "comparison": "subject",
+    "reversed": false,
+    "leftCondition": "split_company",
+    "rightCondition": "split_person",
+    "status": "complete",
+    "report": {
+      "leftReaction": "The observation is relevant, but repeating “ClearReview Systems” in the question feels a little stiff. The offer is concrete.",
+      "rightReaction": "“Your team” makes the question flow more naturally. The offer is still specific about routine replies and leaves KYC and risk decisions with human reviewers.",
+      "leftConcern": "The copy implies faster resolution and fewer repeat tickets, but the supplied context doesn’t establish that these are current problems.",
+      "rightConcern": "Same concern: the promised benefits are plausible, but no current support pain is stated. The call request may be premature without that evidence.",
+      "reason": "Both versions connect document guidance to operator support while preserving human decisions, as the supplied context describes. The right version’s “your team” avoids repeating the company name without adding a new claim. Neither establishes an existing problem, so the short-call invitation is only weakly earned.",
+      "leftInvitationReaction": "I’d need a clearer reason to take a call; the invitation alone doesn’t establish that this is a priority.",
+      "rightInvitationReaction": "I’d be slightly more open to considering it, but the copy still doesn’t show that we have the problem it proposes to solve.",
+      "preferred": "right",
+      "leftQuote": "How much would it help if ClearReview Systems could answer document questions while reviewers stay focused on KYC and risk decisions?",
+      "rightQuote": "How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"The observation is relevant, but repeating “ClearReview Systems” in the question feels a little stiff. The offer is concrete.\",\"rightReaction\":\"“Your team” makes the question flow more naturally. The offer is still specific about routine replies and leaves KYC and risk decisions with human reviewers.\",\"leftConcern\":\"The copy implies faster resolution and fewer repeat tickets, but the supplied context doesn’t establish that these are current problems.\",\"rightConcern\":\"Same concern: the promised benefits are plausible, but no current support pain is stated. The call request may be premature without that evidence.\",\"reason\":\"Both versions connect document guidance to operator support while preserving human decisions, as the supplied context describes. The right version’s “your team” avoids repeating the company name without adding a new claim. Neither establishes an existing problem, so the short-call invitation is only weakly earned.\",\"leftInvitationReaction\":\"I’d need a clearer reason to take a call; the invitation alone doesn’t establish that this is a priority.\",\"rightInvitationReaction\":\"I’d be slightly more open to considering it, but the copy still doesn’t show that we have the problem it proposes to solve.\",\"preferred\":\"right\",\"leftQuote\":\"How much would it help if ClearReview Systems could answer document questions while reviewers stay focused on KYC and risk decisions?\",\"rightQuote\":\"How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0715ccedf73f075d016b14590a114887d2911cba00786b296d",
+    "usage": {
+      "input_tokens": 695,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 388,
+      "output_tokens_details": {
+        "reasoning_tokens": 74
+      },
+      "total_tokens": 1083
+    }
+  },
+  {
+    "caseId": "E07",
+    "comparison": "subject",
+    "reversed": true,
+    "leftCondition": "split_person",
+    "rightCondition": "split_company",
+    "status": "complete",
+    "report": {
+      "leftReaction": "The question about helping the team answer document questions follows naturally from the observation. The offer is on-topic, though its claims about faster resolution and fewer tickets aren’t supported by the company context.",
+      "rightReaction": "The same offer is relevant, but “if ClearReview Systems could answer” sounds less natural than referring to the team doing the work.",
+      "leftConcern": "The context says operator teams need help understanding document requirements and case status; it doesn’t establish that support replies are slow or tickets repeat.",
+      "rightConcern": "The same unsupported benefit claims apply. Naming ClearReview Systems again also adds little after the opening sentence.",
+      "reason": "Both versions connect document guidance with the human KYC and risk decisions described in the context. The left version is slightly more conversational: “your team could answer” names the people doing the work, while “ClearReview Systems could answer” makes the company sound like the actor. The short-call invitation is low-commitment, but the broad claims about resolving questions faster and reducing repeat tickets make the offer less firmly grounded.",
+      "leftInvitationReaction": "A short call seems like a reasonable way to hear more, though the offer alone doesn’t give me a strong reason to accept.",
+      "rightInvitationReaction": "The invitation is similarly low-commitment, but the less natural company-level phrasing doesn’t make the offer more compelling.",
+      "preferred": "left",
+      "leftQuote": "How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?",
+      "rightQuote": "How much would it help if ClearReview Systems could answer document questions while reviewers stay focused on KYC and risk decisions?",
+      "leftRecognition": "relevant",
+      "rightRecognition": "relevant"
+    },
+    "rawText": "{\"leftReaction\":\"The question about helping the team answer document questions follows naturally from the observation. The offer is on-topic, though its claims about faster resolution and fewer tickets aren’t supported by the company context.\",\"rightReaction\":\"The same offer is relevant, but “if ClearReview Systems could answer” sounds less natural than referring to the team doing the work.\",\"leftConcern\":\"The context says operator teams need help understanding document requirements and case status; it doesn’t establish that support replies are slow or tickets repeat.\",\"rightConcern\":\"The same unsupported benefit claims apply. Naming ClearReview Systems again also adds little after the opening sentence.\",\"reason\":\"Both versions connect document guidance with the human KYC and risk decisions described in the context. The left version is slightly more conversational: “your team could answer” names the people doing the work, while “ClearReview Systems could answer” makes the company sound like the actor. The short-call invitation is low-commitment, but the broad claims about resolving questions faster and reducing repeat tickets make the offer less firmly grounded.\",\"leftInvitationReaction\":\"A short call seems like a reasonable way to hear more, though the offer alone doesn’t give me a strong reason to accept.\",\"rightInvitationReaction\":\"The invitation is similarly low-commitment, but the less natural company-level phrasing doesn’t make the offer more compelling.\",\"preferred\":\"left\",\"leftQuote\":\"How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?\",\"rightQuote\":\"How much would it help if ClearReview Systems could answer document questions while reviewers stay focused on KYC and risk decisions?\",\"leftRecognition\":\"relevant\",\"rightRecognition\":\"relevant\"}",
+    "requestedModel": "gpt-6-luna",
+    "providerModel": "gpt-6-luna",
+    "responseId": "resp_0a7e68528098f1eb016b14590ce35887d2830203f006f597e7",
+    "usage": {
+      "input_tokens": 695,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 527,
+      "output_tokens_details": {
+        "reasoning_tokens": 176
+      },
+      "total_tokens": 1222
+    }
+  }
+]

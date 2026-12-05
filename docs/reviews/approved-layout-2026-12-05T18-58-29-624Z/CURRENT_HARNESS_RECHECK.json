@@ -1,0 +1,82 @@
+{
+  "currentHelperSha256": "cd6bfa8fcd52a27d7d3425c54bf1fceff153cde5fe4fbd4d3d8c0a3f1513111e",
+  "note": "Generation-time helper snapshot is retained separately; later Unicode-display fix changes no ASCII example result.",
+  "checked": [
+    {
+      "id": "E01",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "E02",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "E03",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "E04",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "E07",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "E07W",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T01",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T02",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T03",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T04",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T05",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T06",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T07",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T08",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    },
+    {
+      "id": "T09",
+      "hardRules": "pass",
+      "reviewedStructure": "pass"
+    }
+  ],
+  "repeatedOpeningPatterns": []
+}

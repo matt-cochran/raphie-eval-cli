@@ -1,0 +1,47 @@
+{
+  "createdAt": "2026-12-05T18:50:00.040Z",
+  "origin": "Human-requested controlled revision; no model generation",
+  "changes": "A/B use how-much; C retains how-do-you; varied writer openings; observation/question/offer each separated by blank line",
+  "productionPromptChanged": false,
+  "cases": [
+    {
+      "label": "A",
+      "sourceCase": "E07",
+      "input": {
+        "recipient": "Taylor Chen",
+        "company": "ClearReview Systems",
+        "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+        "tone": "direct"
+      },
+      "email": "Hi Taylor,\n\nWhile looking into ClearReview Systems, the document and case-status questions caught my attention.\n\nHow much would it help if your team could answer those questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could automate routine operator support replies on those topics, helping resolve questions faster and reduce repeat tickets while leaving KYC and risk decisions to human reviewers.\n\nWould you be open to a short call?\n\nBest,\nRaphie",
+      "mechanicalResult": "pass",
+      "humanDecision": "pending revised-copy review"
+    },
+    {
+      "label": "B",
+      "sourceCase": "E01",
+      "input": {
+        "recipient": "Jane Doe",
+        "company": "Riverline Sportsbook",
+        "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+        "tone": "direct"
+      },
+      "email": "Hi Jane,\n\nI was looking into Riverline Sportsbook and noticed the game-day support spikes.\n\nHow much would it help if your team could answer withdrawal questions quickly during those spikes?\n\nRaphie could automate routine withdrawal replies to help players get faster answers and reduce repeat tickets.\n\nWould you be open to a short call?\n\nBest,\nRaphie",
+      "mechanicalResult": "pass",
+      "humanDecision": "pending revised-copy review"
+    },
+    {
+      "label": "C",
+      "sourceCase": "E03",
+      "input": {
+        "recipient": "Alex Gould",
+        "company": "Platform Works",
+        "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+        "tone": "direct"
+      },
+      "email": "Hi Alex,\n\nI noticed the partner integration focus while looking into Platform Works.\n\nHow do you answer those questions without drafting each reply from scratch?\n\nRaphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.\n\nWould you be open to a short call?\n\nBest,\nRaphie",
+      "mechanicalResult": "pass",
+      "humanDecision": "pending revised-copy review"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Raphie Outreach CLI
 
-A small TypeScript CLI that generates tailored outreach through OpenAI and enforces the challenge's email rules before printing. It does not send email.
+A small TypeScript CLI using the official OpenAI SDK to generate outreach and check the challenge's email rules before printing. It does not send email.
 
-**Alpha proposal: human review and submission approval are pending.**
+**Implementation verified; final sample HITL and submission approval remain pending.**
 
 ## Run
 
@@ -12,27 +12,35 @@ Requires Node.js 24+ and an OpenAI API key. Tested on Windows with Node 24.19.0.
 npm ci
 ```
 
-Create `.env` from `.env.example` and set `OPENAI_API_KEY`, or supply it through your environment. Do not overwrite an existing `.env` or commit credentials. The default model is `gpt-6-luna`; optional `OPENAI_MODEL` must support the Responses API and low reasoning effort, plus web search when claim review is requested.
+Create `.env` from `.env.example` and set `OPENAI_API_KEY`, or use your environment. Keep credentials out of Git. The default model is `gpt-6-luna`; `OPENAI_MODEL` can select another compatible Responses API model supporting low reasoning effort.
 
 ```sh
 npm start --silent
 npm run verify
-npm run evaluate
 ```
 
-Enter recipient name (given name first), company name, a short description, and `direct` or `warm`. Unicode input is accepted; emails use ASCII spellings and a first-name greeting (`Zoë` becomes `Zoe`). Unsupported name conversions fail with an ASCII-spelling error; the helper still receives the original company name. Questions/diagnostics go to stderr; only the completed email goes to stdout. Exit codes: 0 success, 1 failure, 130 cancellation. `npm test` is offline; `npm run typecheck` checks strict types.
+Enter recipient name (given name first), company, description and `direct` or `warm`. Questions and diagnostics use stderr; stdout contains only the successful email. Exit codes: 0 success, 1 failure, 130 cancellation. `npm test` and `npm run typecheck` are offline.
+
+Unicode input is accepted. Emails use ASCII display spellings and a given-name greeting (`Zoë` becomes `Zoe`); unsupported name conversions request an ASCII spelling. The helper receives the original company name.
 
 ## Design
 
 ```text
-Input -> helper context -> generate body -> assemble -> validate/repair -> email
+Inputs -> helper -> filtered context -> generate -> assemble -> validate/repair -> email
 ```
 
-Four core modules separate terminal/SDK wiring, helper analysis, composition, and pure rules; one optional module validates claim-review observations. At confidence >= 0.70, valid helper hints inform specific workflows. Below that threshold, hint values are withheld: live samples showed that labeling weak hints alone still influenced claims. This is a conservative policy, not a calibrated probability. The description takes precedence; helper failures fall back to it.
+Four core modules own terminal/SDK wiring, helper policy, composition and pure rules. One optional module handles claim review. The only runtime dependency is `openai`.
 
-The complete email passes deterministic checks for bans, punctuation, sentence length and adjacent starters. Generation repairs invalid candidates within a fixed budget, otherwise fails without email output. Sentence counting uses English segmentation with abbreviation/lowercase-boundary handling; whitespace tokens containing letters/digits count as words, including contractions/hyphenated forms as one. Fixed greeting/signature are fragments; global bans still apply to them. API retries, deadlines, input/body sizes and output tokens are bounded.
+Helper confidence >= 0.70 permits compatible hints to guide specific support workflows. Below that threshold their values are withheld: earlier live probes showed that merely labeling weak hints still influenced the copy. The threshold is a conservative routing policy, not calibrated accuracy. The description takes precedence; helper-local failures fall back to it.
 
-Edit `prompts/email.json` to iterate on the writing brief and tone. Both tones require writer-perspective curiosity or a tentative observation, rather than a company-profile opening. Plain language and concise questions are explicit style goals. The prompt includes a sentence/paragraph editorial check and asks for two short paragraphs: one honest recognition question about a relevant task trade-off, then Raphie help addressing that same tension. Code independently enforces ASCII output and the challenge rules; naturalness and meaningful personalization still need review.
+Historical same-input model probes with controlled helper responses illustrated the difference:
+
+- **0.85:** routine verification/KYC replies and support spikes informed the offer.
+- **0.15:** those hints were withheld and the offer stayed with the description.
+
+The complete email passes code checks for bans, ASCII/control characters, sentence length and adjacent starters. Invalid candidates receive bounded repair; exhausted repair or provider failure prints no email. Requests, input/body sizes and output tokens are bounded. Exact counting and transport policies are in the technical plan.
+
+Edit `prompts/email.json` for writing changes. The first body paragraph contains a company-named observation and a separate question to “you” or “your team”; the second contains the connected Raphie offer, separated by a blank line. Operator-capacity/compliance questions use “How much would it help…”, and partner integration uses “How do you…”. A stable company-based opening cue provides variation, with possible collisions. The live harness checks layout and question choices; these are not additional runtime hard gates or guarantees of natural copy.
 
 ## Optional claim review
 
@@ -40,52 +48,28 @@ Edit `prompts/email.json` to iterate on the writing brief and tone. Both tones r
 npm start --silent -- --verify-claims
 ```
 
-Adds one bounded web-search review after generation. Every body sentence must be assessed; concrete company claims need supporting sources, while proposals are labeled `not_a_claim`. Source evidence goes to stderr. Contradicted/unresolved claims, uncertain company identity, or failed/incomplete research cause exit 1 with no email. No automatic rewriting or silent bypass occurs.
-
-Code checks report completeness and consulted-source provenance; a model interprets the claims and evidence. This is not factual certification and can conservatively reject reasonable but uncited inferences. The flag adds research cost/latency; the default flow performs no web search. `--verify-facts` is not an alias.
-
-## Verification and sample
-
-Checked 2026-12-05: earlier clean `npm ci`; current strict typecheck and 175 offline tests. Tests carry requirement IDs and include paired valid/invalid boundary tables, malformed claim reports, and the real CLI/SDK through a network-blocking fixture. `npm run coverage` is available separately; coverage is measured execution, not exhaustive correctness. Windows interactive Unicode input and Ctrl+C were exercised; exit 130 is also tested through the cancellation seam.
-
-Live `gpt-6-luna` access and a complete default CLI run succeeded. The public helper returned HTTP 503; real-service success remains unverified. Controlled helper fixtures with the real model covered company types, contradictory context and low confidence. Earlier prompt probes covered high/low and warm-payment cases. Historical illustrative body excerpts from identical direct inputs:
-
-- **0.85, high KYC/volume:** “Automating routine verification and KYC answers can speed resolution and reduce repeat tickets during support spikes, while sensitive decisions stay with your team.”
-- **0.15, same hints withheld:** “Workflow automation can speed up routine resolutions, reduce repeat tickets, and help agents focus on questions that need their attention.”
-
-`npm run evaluate` runs five offline regression tests for the test-only copy rubric and archived samples. It flags stock phrases and repeated four-word sequences; the ten refreshed live bodies had zero such observations. These are advisory signals, not a naturalness or authorship score. The rubric also supplies requirement-linked manual questions for claim support, meaningful tailoring, tone and clarity.
-
-What is verified: deterministic rules, failure handling, evidence filtering, and report/observer behavior on the tested cases. Live claim-review probes supported a basic public company claim and contradicted an intentionally false one. Strict end-to-end review withheld an email when a support-workflow inference remained unresolved. Source interpretation, naturalness and future model behavior are not guaranteed. Helper POST retries assume analysis is retry-safe; no idempotency guarantee was supplied.
+Adds one bounded web-search review after drafting; it does not provide research to the writer. The selected model must support web search. Incomplete research, uncertain identity or contradicted/unresolved claims block email output. Evidence uses stderr. Code validates sentence coverage and consulted-source provenance; the model interprets evidence. This is not factual certification and can reject reasonable inferences. Default generation performs no web search; `--verify-facts` is not an alias.
 
 ## Generative testing harness
 
-A **generative testing harness** checks generated content against semantic requirements that exact code rules cannot establish. Here, a separate evaluator prompt reviews saved emails for relevance, honest pain framing, flow, naturalness and solution fit, then returns structured, quote-backed observations.
-
-| Layer | Responsibility |
-|---|---|
-| Deterministic tests | Enforce exact email rules; validate evaluator coverage, evidence and expected regression findings. |
-| Generative evaluations | Simulate the intended reader and surface semantic or editorial concerns in actual copy. |
-| Human review (HITL) | Adjudicate those observations and decide whether the copy serves the intended reader. |
+Deterministic tests check exact rules and failure behavior. A separate model-reader rubric checks saved copy for relevance, flow, honest pain framing, naturalness and solution fit. It returns quote-backed observations and concise simulated reactions; **human HITL determines editorial acceptance**, including disagreements with the model. Hard challenge rules still apply.
 
 ```sh
-npm run evaluate:reader -- docs/reviews/flow-comparison-2026-12-05T17-16-38-843Z/results.json
+npm run evaluate
+npm run evaluate:reader -- docs/reviews/approved-layout-2026-12-05T18-58-29-624Z/results.json
 npm run evaluate:reader -- test/fixtures/reader-calibration.json
 ```
 
-These opt-in paid calls use `OPENAI_API_KEY`; `READER_MODEL` selects the evaluator. The harness reviews saved cases and writes raw observations, prompt/model provenance and input hashes under `docs/reviews/`. It stays outside normal generation and `npm test`.
+`evaluate` is an offline, advisory phrase/repetition rubric. `evaluate:reader` makes opt-in paid calls using `OPENAI_API_KEY`; `READER_MODEL` can select the evaluator. It saves raw reports, input snapshots, prompts/model metadata and hashes under `docs/reviews/`. Hidden-label positive/negative controls check the evaluator; missing expected concerns fail the test. One provisional style label remains unresolved and may fail calibration. Model observations do not measure authorship, actual thoughts, readership or conversion. No automatic prompt tuning or approval score is used.
 
-The cycle is **register a hypothesis -> freeze inputs/prompts -> calibrate the evaluator with positive and negative controls -> compare controlled variants -> review with a human**. Expected calibration labels are hidden from the model; missed findings and false positives fail the evaluator test. Simulated reactions are fallible editorial evidence, not actual thoughts, authorship detection or measured reader retention. No self-approval score or automatic prompt optimization is used.
+## Verification and review
 
-[Hypotheses, controlled question-form results and next HITL worksheet](docs/EXPERIMENTS.md) record the evidence behind prompt decisions. The 18 simulated readings did not establish a universal winner; no automatic prompt rewrite followed.
+Checked 2026-12-05: strict types and **195 offline tests**; cases include negative/boundary tables and the real CLI/SDK behind a network-blocking fixture. The final handoff sweep also passed a clean `npm ci` and the six offline rubric tests. Coverage is optional via `npm run coverage`, not proof of correctness.
 
-## Alpha review
+[Latest six direct/warm CLI emails](docs/reviews/approved-layout-2026-12-05T19-24-38-938Z/HITL_REVIEW.md) passed all hard rules; five followed the reviewed layout/question checks. ClearReview direct used “Would it help…” instead of the selected “How much would it help…”, so the live harness correctly exited 1. No rerun concealed that drift. All six used helper fallback; successful live-helper tailoring remains unverified. Human acceptance and disposition of the question-style failure are pending. Older cohorts are historical evidence. The [final handoff sweep](docs/FINAL_REVIEW.md) records cleanup checks and outstanding submission steps.
 
-[Earlier ten-run cohort](docs/reviews/alpha-2026-12-05T16-57-13-265Z/HITL_REVIEW.md) preserves historical end-to-end evidence. [The later three-case cohort](docs/reviews/flow-comparison-2026-12-05T17-16-38-843Z/HITL_REVIEW.md) exercised the current recognition/helpful-if brief: all three passed mechanical checks and used helper fallback. Reader observations and human decisions are separate; quality approval remains pending. Original reviewer-found validator defects were fixed; grounding and naturalness still require judgment.
+`npm run test:live` creates a new paid, ten-case live batch with synthetic inputs; it is excluded from offline verification. No email is sent.
 
-The earlier readability-only refactor preserved 68 captured behavior cases exactly, including prompt requests and CLI transcripts (elapsed timing excluded). Later U02 intentionally changes prompt, greeting and typography behavior. Each module keeps workflow decisions above leaf actions.
+## Supporting notes
 
-[Interview rationale and review findings](docs/RATIONALE.md) explains the trade-offs and likely probes. To create a new paid live batch with synthetic inputs and no fixtures, run `npm run test:live` with your API key configured; it writes a new timestamped folder under `docs/reviews/`. Live batches are excluded from `npm test` and `npm run verify`.
-
-## Design notes
-
-[Original challenge](docs/OBJECTIVE.md) · [Requirements](docs/REQUIREMENTS.md) · [Approach and risks](docs/PLAN_APPROACH.md) · [Contracts, TDD and prompt references](docs/PLAN_TECHNICAL.md) · [Agent agreement](AGENTS.md)
+[Original challenge](docs/OBJECTIVE.md) · [Requirements](docs/REQUIREMENTS.md) · [Approach and risks](docs/PLAN_APPROACH.md) · [Contracts and TDD](docs/PLAN_TECHNICAL.md) · [Interview rationale](docs/RATIONALE.md) · [Hypotheses and evidence](docs/EXPERIMENTS.md) · [Agent agreement](AGENTS.md)

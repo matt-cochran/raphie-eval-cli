@@ -1,0 +1,119 @@
+[
+  {
+    "id": "S01",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nRaphie could automate routine withdrawal replies so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nAt Raphie, we could automate routine withdrawal replies so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S03",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nRaphie could help you automate routine withdrawal replies so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S04",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nRaphie could automate routine partner-integration replies so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S05",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nAt Raphie, we could automate routine partner-integration replies so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S06",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nRaphie could help you automate routine partner-integration replies so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S07",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nRaphie could automate routine document replies so operators get answers sooner, while reviewers retain KYC and risk decisions.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S08",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nAt Raphie, we could automate routine document replies so operators get answers sooner, while reviewers retain KYC and risk decisions.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  },
+  {
+    "id": "S09",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nRaphie could help you automate routine document replies so operators get answers sooner, while reviewers retain KYC and risk decisions.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled solution-lead edit of a live email; exitCode is an evaluator-envelope field, not a separate CLI run"
+  }
+]

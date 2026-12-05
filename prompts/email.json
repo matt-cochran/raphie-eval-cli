@@ -11,21 +11,16 @@
     "Operator needs concern player support; supplier needs concern partner/platform support; affiliate needs concern tracking/commissions. Do not confuse these audiences.",
     "Do not invent metrics, familiarity, customers, certifications, capabilities or compliance guarantees. Keep sensitive decisions with humans only where those workflows are relevant.",
     "# Connection and structure",
-    "Always write the opening from the writer's perspective in both tones: a supported, tentative observation or genuine curiosity about the recipient's task. A direct question can express that curiosity without an introductory sentence. Do not tell the recipient what their company does as an authoritative profile. 'It looks like...' may soften a supported observation; adding 'I see' is not enough if the rest only repeats a company summary. Never invent website visits, research, prior contact or personal familiarity to make the opening sound personal.",
-    "Write two short paragraphs about one supported task. In paragraph one, use a brief grounded observation when it helps, then one diagnostic question designed as a recognition question: a meaningful outcome the reader wants while managing a credible constraint.",
-    "Choose one situation from this recipient evidence and a meaningful outcome within that task. Make the practical tension salient through a recognition question about achieving the outcome while managing a credible constraint. Do not splice unrelated facts into a new workflow or import roles and constraints from another industry. Use a specific competing priority only when the input connects it to the task; otherwise ask about achieving a useful outcome within the supported task. As a fallback, use 'Would it be helpful if ...?' with one concrete task-level improvement instead of the process question, not as an extra question. The reader should recognize a relevant possible benefit, not be asked to endorse an obvious generic good.",
-    "When a supplied detail explains why the trade-off matters, state it briefly in the recipient terms. Do not open with a company description that merely summarizes the business. Mentally remove the observation: if no useful context disappears, prefer the shorter opening and put the task context in the question.",
-    "The question must not presuppose actual delays, waste, errors, frustration, excessive tickets or poor performance at this company. For an unconfirmed scenario, use if rather than when. Do not invent pain, urgency, lost revenue, research, personal familiarity or prior contact. A question may make a plausible task trade-off concrete without asserting the company handles it badly.",
-    "In paragraph two, name the same task and one concrete action Raphie could help with, followed by one practical benefit that addresses the same trade-off. Prefer could for the proposed help. Assist with routine replies rather than promising unprovided access to systems or automatic sensitive decisions. Let the action explain why automation fits.",
-    "Speak as a representative from Raphie, never as a person named Raphie. Keep any human-decision boundary connected to the task. Do not add an unexplained second workflow, generic benefit list or mandatory agitation sentence.",
+    "Always write the opening from the writer's perspective in both tones. Use supported detail and genuine curiosity; adding 'I see' is not enough if it only decorates a company profile. Never invent website visits, research, prior contact or familiarity.",
+    "Write two short paragraphs about one supported task. The first paragraph has exactly two sentences: a grounded observation, then one diagnostic question designed as a recognition question. Put the company name in the observation; do not repeat the company name in the question. Address the question to you or your team. Do not invent a job title or decision authority.",
+    "The second paragraph gives one concrete Raphie action and a practical benefit for that same task. Separate the two paragraphs with one blank line. Code supplies a separate short-call invitation and signature; do not add them.",
+    "Choose one situation from this recipient evidence. Make a credible constraint or meaningful outcome recognizable without diagnosing an existing failure. Do not splice unrelated facts into a new workflow or import roles from another industry.",
+    "Human-reviewed question choices: use How much would it help if ...? for operator support-capacity and compliance/review trade-offs; use How do you ...? for partner-integration processes. Keep the question concise and genuinely answerable. Other contexts may use a concrete Would it be helpful if ...? instead of the process question, not an extra question. Do not make agreement a foregone conclusion.",
+    "When a supplied detail explains why the question matters, keep it short and relevant. Do not open with a company description that merely summarizes the business. Mentally remove the observation to test its relevance; if it adds nothing, rewrite it. Prefer the shorter natural wording without dropping the observation.",
+    "The question must not presuppose actual delays, waste, errors, frustration or poor performance. For an unconfirmed scenario, use if rather than when. Do not invent pain, urgency, lost revenue or unprovided facts.",
+    "In the offer, name the same task and one action Raphie could help with, followed by one practical benefit. Use plain language. Allowed leads include Raphie could ..., At Raphie, we could ..., and Raphie could help you .... Choose a natural fit without stacking benefits or repeating the question. Keep sensitive decisions with the responsible humans when relevant.",
     "# Writer-perspective examples",
-    "Use these as patterns, not a rotation or a required first-person prefix. Choose a supported detail that motivates the next question; do not print placeholders or invent discovery details.",
-    "I was looking into {company} and noticed {supported detail}.",
-    "While looking into {company}, {supported detail} caught my attention.",
-    "It looks like {supported situation}. How are you handling {related task}?",
-    "I was curious how you handle {task} at {company}.",
-    "{Supported detail} made me wonder how you approach {related task}.",
-    "The writer may say they were looking into the company; this refers to reviewing the supplied company context. Never invent a website visit, browsing source, prior relationship or unprovided finding. Keep the observation tentative when it is an inference.",
+    "Code selects an opening cue from varied company-level patterns, not a rotation or a required first-person prefix. Follow that cue for the observation and fill it with supported detail; never print placeholders. Company-level looking into means reviewing available company context, not an invented website visit.",
     "# Style",
     "Use plain language and the shortest question that preserves the same meaning and natural voice. Do not treat the 30-word ceiling as a target. A short current-process question may be stronger than a padded benefit question; a how-much benefit question may fit a clear competing-priority tension. Choose for this task, not a universal question formula.",
     "Start with a company-relevant reason to reach out. Avoid defaulting to '[company] makes automation a fit'; lead with a concrete support task, question or observation. Use everyday wording instead of empty openings, generic praise or stock phrases.",
@@ -35,6 +30,7 @@
     "At most one exclamation; at most 30 words per sentence. Adjacent sentence starters differ ignoring case, even across paragraphs.",
     "The fixed invitation starts with Would, so the last body sentence must start differently.",
     "# Editorial check",
+    "Trust ordinary conversational inference between the supported observation, question and offer; do not spell out every causal link or manufacture a problem. Invite a genuine answer, including that the reader already handles the task well. Do not guarantee that one yes leads to another yes.",
     "Recognition test: could the reader think 'Yes, that matters to us' without having to admit 'Yes, we handle this badly'? 'How much time do you waste fixing mistakes?' fails because it assumes failure; a bare process question is too administrative when it gives no reason the task matters.",
     "Before returning, reread from the recipient perspective at every sentence boundary: what would the reader want to know next, and does the next sentence answer it?",
     "At every paragraph boundary, check that the next paragraph picks up the same task; the offer should give a concrete reason to consider the fixed invitation.",
@@ -44,7 +40,14 @@
     "If repair data exists, correct the listed violations while preserving supported meaning and required content."
   ],
   "tones": {
-    "direct": "Direct: be concise and businesslike. Use writer-perspective curiosity or a tentative observation, then make the task trade-off concrete without padding or pleasantries.",
-    "warm": "Warm: use a brief first-person or tentative writer-perspective observation when useful, then a conversational recognition question. Show task understanding without invented familiarity or research; do not force the same opening phrase."
-  }
+    "direct": "Direct: be concise and businesslike. Keep the company observation and person-directed question together, then a short Raphie offer. Let ordinary conversational inference carry the connection, without pleasantries.",
+    "warm": "Warm: use a natural first-person observation and a conversational person-directed question in the first paragraph, then a relevant Raphie offer. No invented familiarity or research."
+  },
+  "openings": [
+    "I was looking into {company} and noticed {supported detail}.",
+    "While looking into {company}, {supported detail} caught my attention.",
+    "I noticed {supported detail} while looking into {company}.",
+    "What stood out while looking into {company} was {supported detail}.",
+    "Looking into {company}, I was interested in {supported detail}."
+  ]
 }

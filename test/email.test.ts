@@ -294,9 +294,38 @@ test('[R03.b/e, U02] both tones require writer perspective rather than a prefixe
 test('[R03.b/e, U02] provides varied company-level observation patterns without inventing a website visit', async () => {
   let prompt = '';
   await run(async request => { prompt = request.instructions; return body; });
-  assert.match(prompt, /I was looking into \{company\}/);
-  assert.match(prompt, /While looking into \{company\}/);
-  assert.match(prompt, /caught my attention/);
+  const config = JSON.parse(await readFile(new URL('../prompts/email.json', import.meta.url), 'utf8')) as { openings: string[] };
+  assert.ok(config.openings.length >= 3);
+  assert.ok(config.openings.some(line => line.startsWith('I was looking into {company}')));
+  assert.ok(config.openings.some(line => line.startsWith('While looking into {company}')));
+  assert.match(prompt, /# Opening cue/);
   assert.match(prompt, /patterns.*not.*rotation/i);
   assert.match(prompt, /never invent.*website/i);
+});
+
+test('[R03.b-e, U02] reviewed layout requires company observation then person question in the first paragraph', async () => {
+  for (const tone of ['direct', 'warm'] as const) {
+    let prompt = '';
+    await run(async request => { prompt = request.instructions; return body; }, none, { ...input, tone });
+    assert.match(prompt, /first paragraph.*observation.*question/i);
+    assert.match(prompt, /company name.*observation/i);
+    assert.match(prompt, /do not repeat the company name.*question/i);
+    assert.match(prompt, /second paragraph.*Raphie/i);
+    assert.match(prompt, /blank line/i);
+    assert.match(prompt, /How much would it help/);
+    assert.match(prompt, /How do you/);
+    assert.doesNotMatch(prompt, /observation when it helps|without an introductory sentence/);
+  }
+});
+test('[R03.e, U02] independent runs receive stable, different opening cues for the reviewed companies', async () => {
+  const cues: string[] = [];
+  for (const company of ['ClearReview Systems', 'Riverline Sportsbook', 'Platform Works', 'ClearReview Systems']) {
+    let prompt = '';
+    await run(async request => { prompt = request.instructions; return `${company} handles support questions. Raphie helps teams answer them.`; }, none, { ...input, company });
+    const cue = prompt.split('# Opening cue\n')[1];
+    assert.ok(cue, 'Generation must receive an explicit opening cue');
+    cues.push(cue);
+  }
+  assert.equal(cues[0], cues[3]);
+  assert.equal(new Set(cues.slice(0, 3)).size, 3);
 });

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import writingPrompt from '../prompts/email.json' with { type: 'json' };
 import { checkEmail, renderEmail, greetingFor, asciiName, type EmailParts, type Violation } from './email-rules.js';
 import type { CompanyContext } from './company-analysis.js';
@@ -64,7 +65,11 @@ function prepareWritingBrief(input: EmailInput, context: CompanyContext): Writin
     const role = roles[context.hints.companyType ?? ''];
     if (role) focus.push(role);
   }
-  const writingInstructions = `${writingPrompt.instructions.join('\n')}\n# Tone\n${writingPrompt.tones[input.tone]}`;
+  // U02: stateless CLI runs need an explicit cue; a palette alone repeated one opener.
+  const openingIndex = createHash('sha256').update(input.company).digest().readUInt32BE(0) % writingPrompt.openings.length;
+  const openingCue = writingPrompt.openings[openingIndex];
+  if (!openingCue) throw new Error('Configure at least one opening pattern.');
+  const writingInstructions = `${writingPrompt.instructions.join('\n')}\n# Tone\n${writingPrompt.tones[input.tone]}\n# Opening cue\n${openingCue}`;
   const tailoredInstructions = focus.length
     ? `${writingInstructions}\nTailoring focus for this email: ${focus.join('; ')}. Include a specific relevant workflow from this focus beyond repeating the description, unless contradicted by the description.`
     : writingInstructions;

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "T01",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nRaphie could automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nAt Raphie, we could automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T03",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Jane,\n\nWhat stood out while looking into Riverline Sportsbook was the mix of game-day support spikes and KYC questions. How much would it help your team if routine KYC questions were resolved faster while reviews stayed with your staff?\n\nRaphie could help you automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T04",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nRaphie could automate workflows for partner integration questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T05",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nAt Raphie, we could automate workflows for partner integration questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T06",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_do",
+    "stdout": "Hi Alex,\n\nI noticed Platform Works answers partner integration questions for its B2B platform clients. How do you handle those questions as partners connect to your platform?\n\nRaphie could help you automate workflows for partner integration questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T07",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nRaphie could automate responses to document-requirement and case-status questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T08",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nAt Raphie, we could automate responses to document-requirement and case-status questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  },
+  {
+    "id": "T09",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "questionStyle": "how_much",
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, its work helping operator teams understand document requirements and case status caught my attention. How much would it help if your team could resolve those support questions faster while human reviewers retain KYC and risk decisions?\n\nRaphie could help you automate responses to document-requirement and case-status questions, helping your team resolve them faster.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "origin": "Controlled edit of the actual offer; only solution lead changes, not a new CLI run"
+  }
+]

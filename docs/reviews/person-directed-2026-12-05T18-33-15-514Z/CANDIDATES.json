@@ -1,0 +1,44 @@
+[
+  {
+    "id": "E01",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "variants": {
+      "current": "I was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.\n\nRaphie could automate routine withdrawal replies to help players get faster answers and reduce repeat tickets.",
+      "split_company": "While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work. How does Riverline Sportsbook handle withdrawal questions during busy periods while keeping up with game-day support?\n\nRaphie could automate routine withdrawal replies to help players get faster answers and reduce repeat tickets.",
+      "split_person": "While looking into Riverline Sportsbook, I noticed withdrawals and game-day spikes both feature in your support work. How do you handle withdrawal questions during busy periods while keeping up with game-day support?\n\nRaphie could automate routine withdrawal replies to help players get faster answers and reduce repeat tickets."
+    }
+  },
+  {
+    "id": "E03",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "variants": {
+      "current": "I was curious how Platform Works handles partner integration questions while keeping support focused on partner needs. Could routine queries be resolved faster without pulling time from more complex issues?\n\nRaphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.",
+      "split_company": "While looking into Platform Works, I noticed the focus on partner integration rather than player support. How does Platform Works answer routine partner integration questions without drafting each reply from scratch?\n\nRaphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.",
+      "split_person": "While looking into Platform Works, I noticed the focus on partner integration rather than player support. How do you answer routine partner integration questions without drafting each reply from scratch?\n\nRaphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets."
+    }
+  },
+  {
+    "id": "E07",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "variants": {
+      "current": "I was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.\n\nRaphie could automate routine operator support replies on those topics, helping resolve questions faster and reduce repeat tickets while leaving KYC and risk decisions to human reviewers.",
+      "split_company": "While looking into ClearReview Systems, I noticed document guidance sits alongside human KYC and risk decisions. How much would it help if ClearReview Systems could answer document questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could automate routine operator support replies on those topics, helping resolve questions faster and reduce repeat tickets while leaving KYC and risk decisions to human reviewers.",
+      "split_person": "While looking into ClearReview Systems, I noticed document guidance sits alongside human KYC and risk decisions. How much would it help if your team could answer document questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could automate routine operator support replies on those topics, helping resolve questions faster and reduce repeat tickets while leaving KYC and risk decisions to human reviewers."
+    }
+  }
+]

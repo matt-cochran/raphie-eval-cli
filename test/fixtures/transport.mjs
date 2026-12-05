@@ -1,9 +1,20 @@
 // N08: test-only preload. No request can escape to a real service.
 import assert from 'node:assert/strict';
 let calls = 0;
+const mode = process.env.CLI_FIXTURE;
+const stalled = ['sdk-timeout', 'workflow-timeout', 'sdk-cancel'].includes(mode);
+let transportAborted = false;
+// Shorten only the selected production timer; retain its actual callback and signal path.
+const realSetTimeout = globalThis.setTimeout;
+if (mode === 'sdk-timeout' || mode === 'workflow-timeout') globalThis.setTimeout = (callback, delay, ...args) =>
+  realSetTimeout(callback, delay === (mode === 'sdk-timeout' ? 25_000 : 90_000) ? 50 : delay, ...args);
+if (stalled || ['provider-401', 'provider-429', 'connection-reset'].includes(mode)) {
+  process.on('exit', () => {
+    if (calls !== 1 || (stalled && !transportAborted)) process.stdout.write('Transport contract failed');
+  });
+}
 globalThis.fetch = async (url, init) => {
   const address = String(url);
-  const mode = process.env.CLI_FIXTURE;
   if (address === 'https://code-challenge-basic-463015353641.us-central1.run.app/company-analysis') {
     if (mode === 'ascii-input') assert.equal(JSON.parse(init.body).name, "L'Étoile Gaming");
     if (mode === 'helper-down') return new Response('', { status: 400 });
@@ -16,6 +27,19 @@ globalThis.fetch = async (url, init) => {
   assert.equal(request.max_output_tokens, 1500);
   assert.equal(request.store, false);
   assert.equal(new Headers(init.headers).get('x-stainless-retry-count'), '0');
+  if (mode === 'provider-401' || mode === 'provider-429') {
+    return Response.json({ error: { message: 'private sentinel-key-sample' } },
+      { status: mode === 'provider-401' ? 401 : 429, headers: { 'retry-after': '1' } });
+  }
+  if (mode === 'connection-reset') throw new TypeError('private ECONNRESET sentinel-key-sample');
+  if (stalled) {
+    if (mode === 'sdk-cancel') realSetTimeout(() => process.emit('SIGINT'), 50);
+    return await new Promise((resolve, reject) => {
+      const abort = () => { transportAborted = true; reject(new DOMException('Aborted', 'AbortError')); };
+      if (init.signal.aborted) abort();
+      else init.signal.addEventListener('abort', abort, { once: true });
+    });
+  }
   if (mode === 'error') {
     assert.equal(calls, 1, 'Provider failure must not retry');
     return Response.json({ error: { message: 'private sentinel-key-sample', type: 'server_error' } }, { status: 500 });

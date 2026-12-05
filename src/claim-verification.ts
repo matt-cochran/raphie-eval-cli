@@ -49,23 +49,23 @@ function safeUrl(value: string): string | null {
 }
 
 function readClaimReport(text: string, sentences: string[]): Omit<ClaimReview, 'accepted'> {
-    const value: unknown = JSON.parse(text);
-    if (!value || typeof value !== 'object') throw new Error('Invalid claim observations');
-    const raw = value as Record<string, unknown>;
-    const identity = raw.identity;
-    if (identity !== 'confirmed' && identity !== 'ambiguous' && identity !== 'not_found') throw new Error('Invalid claim observations');
-    if (!Array.isArray(raw.assessments) || raw.assessments.length !== sentences.length) throw new Error('Invalid claim observations');
-    const assessments: ClaimAssessment[] = raw.assessments.map((item: unknown, index: number) => {
-      if (!item || typeof item !== 'object') throw new Error('Invalid claim observations');
-      const claim = item as Record<string, unknown>;
-      const { sentence, status, evidence } = claim;
-      if (typeof sentence !== 'string' || sentence !== sentences[index]) throw new Error('Invalid claim observations');
-      if (status !== 'supported' && status !== 'contradicted' && status !== 'unresolved' && status !== 'not_a_claim') throw new Error('Invalid claim observations');
-      if (evidence !== null && typeof evidence !== 'string') throw new Error('Invalid claim observations');
-      if (claim.sourceUrl !== null && typeof claim.sourceUrl !== 'string') throw new Error('Invalid claim observations');
-      return { sentence, status, sourceUrl: claim.sourceUrl, evidence };
-    });
-    return { identity, assessments };
+  const value: unknown = JSON.parse(text);
+  if (!value || typeof value !== 'object') throw new Error('Invalid claim observations');
+  const raw = value as Record<string, unknown>;
+  const identity = raw.identity;
+  if (identity !== 'confirmed' && identity !== 'ambiguous' && identity !== 'not_found') throw new Error('Invalid claim observations');
+  if (!Array.isArray(raw.assessments) || raw.assessments.length !== sentences.length) throw new Error('Invalid claim observations');
+  const assessments: ClaimAssessment[] = raw.assessments.map((item: unknown, index: number) => {
+    if (!item || typeof item !== 'object') throw new Error('Invalid claim observations');
+    const claim = item as Record<string, unknown>;
+    const { sentence, status, evidence } = claim;
+    if (typeof sentence !== 'string' || sentence !== sentences[index]) throw new Error('Invalid claim observations');
+    if (status !== 'supported' && status !== 'contradicted' && status !== 'unresolved' && status !== 'not_a_claim') throw new Error('Invalid claim observations');
+    if (evidence !== null && typeof evidence !== 'string') throw new Error('Invalid claim observations');
+    if (claim.sourceUrl !== null && typeof claim.sourceUrl !== 'string') throw new Error('Invalid claim observations');
+    return { sentence, status, sourceUrl: claim.sourceUrl, evidence };
+  });
+  return { identity, assessments };
 }
 
 const instructions = `Search for this exact company, using its description to disambiguate identity.

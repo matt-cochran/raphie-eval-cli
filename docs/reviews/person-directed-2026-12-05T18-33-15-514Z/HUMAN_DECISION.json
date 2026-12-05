@@ -1,0 +1,8 @@
+{
+  "decision": "keep candidate for HITL first",
+  "integrateActivePrompt": false,
+  "authority": "Human HITL determines editorial and semantic acceptance over contradictory model simulations.",
+  "simulationPurpose": "Surface possible issues and help evaluate remediation; no approval or veto.",
+  "hardConstraints": "Challenge requirements remain mandatory.",
+  "wholeCopyApproval": "pending"
+}

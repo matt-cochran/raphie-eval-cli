@@ -1,0 +1,70 @@
+{
+  "reason": "Correct prior manual action mismatch; use each exact generated action. First trial retained and not used for choosing a lead.",
+  "design": "Three contexts x three leads. Same observation, question, actual action and benefit per context. All9 variants pass deterministic hard and structure checks.",
+  "decision": "No automated winner; reader observations advisory; human selects.",
+  "mapping": [
+    {
+      "id": "T01",
+      "sourceCase": "E01",
+      "condition": "company",
+      "lead": "Raphie could ",
+      "action": "automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews."
+    },
+    {
+      "id": "T02",
+      "sourceCase": "E01",
+      "condition": "sender",
+      "lead": "At Raphie, we could ",
+      "action": "automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews."
+    },
+    {
+      "id": "T03",
+      "sourceCase": "E01",
+      "condition": "person",
+      "lead": "Raphie could help you ",
+      "action": "automate routing for routine KYC questions and give agents relevant answers, helping resolve player tickets faster while your team handles reviews."
+    },
+    {
+      "id": "T04",
+      "sourceCase": "E03",
+      "condition": "company",
+      "lead": "Raphie could ",
+      "action": "automate workflows for partner integration questions, helping your team resolve them faster."
+    },
+    {
+      "id": "T05",
+      "sourceCase": "E03",
+      "condition": "sender",
+      "lead": "At Raphie, we could ",
+      "action": "automate workflows for partner integration questions, helping your team resolve them faster."
+    },
+    {
+      "id": "T06",
+      "sourceCase": "E03",
+      "condition": "person",
+      "lead": "Raphie could help you ",
+      "action": "automate workflows for partner integration questions, helping your team resolve them faster."
+    },
+    {
+      "id": "T07",
+      "sourceCase": "E07",
+      "condition": "company",
+      "lead": "Raphie could ",
+      "action": "automate responses to document-requirement and case-status questions, helping your team resolve them faster."
+    },
+    {
+      "id": "T08",
+      "sourceCase": "E07",
+      "condition": "sender",
+      "lead": "At Raphie, we could ",
+      "action": "automate responses to document-requirement and case-status questions, helping your team resolve them faster."
+    },
+    {
+      "id": "T09",
+      "sourceCase": "E07",
+      "condition": "person",
+      "lead": "Raphie could help you ",
+      "action": "automate responses to document-requirement and case-status questions, helping your team resolve them faster."
+    }
+  ]
+}

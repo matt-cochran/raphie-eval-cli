@@ -1,0 +1,18 @@
+
+test('[R03.b/e, U02] puts the company in the observation and addresses the person in a separate question', async () => {
+  for (const tone of ['direct', 'warm'] as const) {
+    let prompt = '';
+    await run(async request => { prompt = request.instructions; return body; }, none, { ...input, tone });
+    assert.match(prompt, /company name.*observation/i);
+    assert.match(prompt, /question.*you.*your team/i);
+    assert.match(prompt, /do not repeat the company name.*question/i);
+    assert.match(prompt, /do not invent.*(?:job title|authority)/i);
+  }
+});
+test('[R03.b/c/e, U02] permits ordinary conversational inference without demanding a scripted yes', async () => {
+  let prompt = '';
+  await run(async request => { prompt = request.instructions; return body; });
+  assert.match(prompt, /ordinary conversational inference/i);
+  assert.match(prompt, /genuine answer/i);
+  assert.match(prompt, /do not.*guarantee.*yes/i);
+});
