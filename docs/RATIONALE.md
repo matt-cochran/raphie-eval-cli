@@ -38,6 +38,6 @@ An earlier independent review caught two validator defects: dotted initialisms c
 
 ## Before handoff
 
-Implementation, tests and review evidence were committed and pushed to main in b271bc6; this documentation follow-up is authorized for commit and push. Human copy acceptance and private-repository reviewer access still need confirmation before submission. No reviewer notification or submission email has been sent. Confirm the actual deadline and requested reviewer tag from OBJECTIVE.md.
+Implementation, tests and review evidence were pushed to main in b271bc6; the reviewer-documentation follow-up was pushed in 497383c. GitHub confirmed that agould65 has read access to the private repository, with no pending invitation. No invitation was needed or sent during this check. Human copy acceptance remains pending. No reviewer notification or submission email has been sent. Confirm the actual deadline and requested reviewer tag from OBJECTIVE.md.
 
 Be ready to explain and modify the code, reproduce a test and discuss what could be removed. AI assistance is disclosed, as the challenge permits. The candidate owns the result; this guide is not a substitute for understanding it. Next useful work is human copy adjudication and healthy-helper replay, rather than more infrastructure or an automatic tuning loop.
