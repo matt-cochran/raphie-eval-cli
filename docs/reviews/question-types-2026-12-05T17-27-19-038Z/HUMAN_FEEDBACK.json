@@ -1,0 +1,55 @@
+{
+  "reviewer": "user",
+  "status": "partial HITL feedback; whole-email approval not supplied",
+  "sharedOpeningDecision": "reject all three factual company-summary openings; require writer perspective, not a profile or insulting explanation of the recipient business",
+  "questionPreferences": {
+    "ClearReview Systems": {
+      "rankedGroups": [
+        [
+          "Q05"
+        ],
+        [
+          "Q07"
+        ],
+        [
+          "Q03"
+        ]
+      ]
+    },
+    "Riverline Sportsbook": {
+      "rankedGroups": [
+        [
+          "Q09"
+        ],
+        [
+          "Q02",
+          "Q06"
+        ]
+      ]
+    },
+    "Platform Works": {
+      "preferred": "Q01",
+      "lowerAlternativesUnordered": [
+        "Q08",
+        "Q04"
+      ],
+      "reason": "shorter and punchier; alternatives too verbose"
+    }
+  },
+  "additionalCriteria": [
+    "Writer-perspective observations or curiosity; softened observations may use it looks like",
+    "Never invent research or prior contact to create personalization",
+    "Plain language in writing and evaluation; not just compliance with a word ceiling"
+  ],
+  "stillPending": [
+    "pain honesty for each whole email",
+    "solution acceptance",
+    "whole-email approval",
+    "new writer-perspective candidates"
+  ],
+  "acceptedCompanyLevelOpeningPatterns": [
+    "I was looking into {company} and noticed {supported detail}.",
+    "While looking into {company}, I noticed {supported detail}."
+  ],
+  "researchScopeClarification": "The user states company-level looking is true. Do not replace it with a specific website visit or unprovided source claim."
+}

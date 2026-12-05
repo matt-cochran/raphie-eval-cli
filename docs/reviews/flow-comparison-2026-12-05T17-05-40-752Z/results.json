@@ -1,0 +1,77 @@
+[
+  {
+    "id": "E01",
+    "purpose": "Operator/direct; compare tone with E02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:05:40.767Z",
+    "durationMs": 9457,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Jane,\n\nAt Riverline Sportsbook, high withdrawal volume can make clear answers about required documents important. How can players get prompt answers while reviewers keep time and judgment for KYC decisions?\n\nRaphie could automate routine player-support replies about withdrawal documents, helping players get answers faster and reducing repeat tickets while reviewers retain KYC judgment.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E03",
+    "purpose": "B2B supplier/direct; no player-support attribution",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:05:50.226Z",
+    "durationMs": 4003,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Alex,\n\nFor Platform Works, timely answers to partner integration questions can help partners keep moving while your team focuses on complex issues. If routine setup questions come alongside nuanced integration cases, would it help to answer the basics quickly and keep specialists available for judgment-heavy work?\n\nRaphie could automate routine replies to common partner integration questions, helping partners get answers faster and reducing repeat tickets while your team handles nuanced issues.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E07",
+    "purpose": "Compliance supplier; do not promise automated approvals",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:05:54.230Z",
+    "durationMs": 4717,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Taylor,\n\nIf operator teams need prompt answers about document requirements or case status, how can they get them while reviewers keep time and judgment for KYC and risk decisions?\n\nFor ClearReview Systems, Raphie could automate routine support replies on those topics, helping operators get answers faster while reviewers retain judgment on KYC and risk.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  }
+]

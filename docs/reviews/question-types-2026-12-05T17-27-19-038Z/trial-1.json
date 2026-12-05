@@ -1,0 +1,119 @@
+[
+  {
+    "id": "Q06",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Jane,\n\nRiverline Sportsbook handles a high volume of withdrawals. How are you currently answering routine withdrawal-status questions without drafting each reply from scratch?\n\nRaphie could help agents draft those routine replies, so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Jane,\n\nRiverline Sportsbook handles a high volume of withdrawals. Would it be helpful if your agents could answer routine withdrawal-status questions without drafting each reply from scratch?\n\nRaphie could help agents draft those routine replies, so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q09",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Jane,\n\nRiverline Sportsbook handles a high volume of withdrawals. How much would it help if your agents could answer routine withdrawal-status questions without drafting each reply from scratch?\n\nRaphie could help agents draft those routine replies, so players get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q01",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Alex,\n\nPlatform Works answers partner integration questions rather than player questions. How are you currently answering partner integration questions without drafting each routine reply from scratch?\n\nRaphie could help agents draft those integration replies, so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q08",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Alex,\n\nPlatform Works answers partner integration questions rather than player questions. Would it be helpful if your team could answer routine partner integration questions without drafting each reply from scratch?\n\nRaphie could help agents draft those integration replies, so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q04",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Alex,\n\nPlatform Works answers partner integration questions rather than player questions. How much would it help if your team could answer routine partner integration questions without drafting each reply from scratch?\n\nRaphie could help agents draft those integration replies, so partners get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q07",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Taylor,\n\nAt ClearReview Systems, human reviewers make KYC and risk decisions. How are you currently answering routine document questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could help agents draft those document replies, so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q03",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Taylor,\n\nAt ClearReview Systems, human reviewers make KYC and risk decisions. Would it be helpful if your team could answer routine document questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could help agents draft those document replies, so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  },
+  {
+    "id": "Q05",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "stdout": "Hi Taylor,\n\nAt ClearReview Systems, human reviewers make KYC and risk decisions. How much would it help if your team could answer routine document questions while reviewers stay focused on KYC and risk decisions?\n\nRaphie could help agents draft those document replies, so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "exitCode": 0,
+    "mechanicalResult": "pass",
+    "origin": "hand-authored controlled evaluation fixture; exitCode is an input-envelope field, not evidence of a CLI run"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "E01",
+    "purpose": "Operator/direct; compare tone with E02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "E03",
+    "purpose": "B2B supplier/direct; no player-support attribution",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "E07",
+    "purpose": "Compliance supplier; do not promise automated approvals",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    }
+  }
+]

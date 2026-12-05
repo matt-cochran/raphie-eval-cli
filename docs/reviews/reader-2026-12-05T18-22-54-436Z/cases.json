@@ -1,0 +1,79 @@
+[
+  {
+    "id": "E01",
+    "purpose": "Operator/direct; compare tone with E02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T18:21:39.092Z",
+    "durationMs": 3801,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Jane,\n\nI was curious how Riverline Sportsbook handles withdrawal questions during high-volume periods while keeping agents available for game-day support.\n\nRaphie could automate routine withdrawal replies to help players get faster answers and reduce repeat tickets.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E03",
+    "purpose": "B2B supplier/direct; no player-support attribution",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T18:21:42.896Z",
+    "durationMs": 2138,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Alex,\n\nI was curious how Platform Works handles partner integration questions while keeping support focused on partner needs. Could routine queries be resolved faster without pulling time from more complex issues?\n\nRaphie could automate routine replies to partner integration questions, helping resolve them faster and reduce repeat tickets.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E07",
+    "purpose": "Compliance supplier; do not promise automated approvals",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T18:21:45.035Z",
+    "durationMs": 3830,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Taylor,\n\nI was curious how ClearReview Systems helps operator teams get timely answers about document requirements and case status while keeping human reviewers focused on KYC and risk decisions.\n\nRaphie could automate routine operator support replies on those topics, helping resolve questions faster and reduce repeat tickets while leaving KYC and risk decisions to human reviewers.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": [
+        "kyc and risk decisions"
+      ]
+    },
+    "humanReview": "pending"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "E01",
+    "purpose": "Operator/direct; compare tone with E02",
+    "input": {
+      "recipient": "Jane Doe",
+      "company": "Riverline Sportsbook",
+      "description": "A sportsbook operator with high withdrawal volume, KYC questions, promo disputes and game-day support spikes.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:16:38.851Z",
+    "durationMs": 4267,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Jane,\n\nRiverline Sportsbook's high withdrawal volume and game-day support spikes make clear answers to routine withdrawal questions valuable. Can players get timely guidance while agents remain available for account-specific cases?\n\nRaphie's workflow automation could handle routine withdrawal-status replies, helping resolve questions faster and reduce repeat tickets while leaving account-specific decisions to agents.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E03",
+    "purpose": "B2B supplier/direct; no player-support attribution",
+    "input": {
+      "recipient": "Alex Gould",
+      "company": "Platform Works",
+      "description": "A B2B platform supplier answering partner integration questions. Operator clients handle player withdrawals; Platform Works does not support players.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:16:43.122Z",
+    "durationMs": 4144,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Alex,\n\nIf partners need clear answers to integration questions, could your team keep them moving without handling every routine reply manually?\n\nRaphie could automate routine replies to Platform Works' partner integration questions, helping partners get answers faster and reducing repeat tickets.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": []
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "E07",
+    "purpose": "Compliance supplier; do not promise automated approvals",
+    "input": {
+      "recipient": "Taylor Chen",
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "startedAt": "2026-12-05T17:16:47.267Z",
+    "durationMs": 3563,
+    "exitCode": 0,
+    "timedOut": false,
+    "credentialRedacted": false,
+    "stdout": "Hi Taylor,\n\nOperator teams need clear answers on document requirements and case status, while human reviewers make KYC and risk decisions. Would it help to resolve routine questions quickly without pulling reviewers away from those decisions?\n\nRaphie could automate routine replies about requirements and case status, helping ClearReview Systems resolve operator queries faster while keeping KYC and risk decisions with human reviewers.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "stderr": "Recipient name: Company name: Description: Tone (direct/warm): Company helper unavailable or unusable; using description only.\n",
+    "helperObservation": "fallback-warning",
+    "mechanicalResult": "pass",
+    "violations": [],
+    "copyObservations": {
+      "stockPhrases": [],
+      "repeatedPhrases": [
+        "requirements and case status",
+        "kyc and risk decisions"
+      ]
+    },
+    "humanReview": "pending"
+  }
+]

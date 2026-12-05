@@ -1,0 +1,111 @@
+{
+  "startedAt": "2026-12-05T17:27:19.038Z",
+  "status": "registered before paid experiment calls",
+  "design": "3 contexts x 3 question forms x 2 independent reader runs = 18 calls; no additional generation",
+  "origin": "Controlled hand-authored edits grounded in challenge case descriptions, not nine live generations.",
+  "controls": "For each context, observation, offer, greeting, invitation and signature identical. Would versus How much share the exact if-clause. Labels and hypotheses withheld from model.",
+  "limits": "Same model reader simulations are proxies, not actual mental states or readership data; three direct-tone synthetic contexts cannot establish a global optimum. No significance claim.",
+  "decisionRule": "Do not rewrite the production prompt automatically. Retain contradictory findings. A consistent concern across both runs in multiple contexts argues against a universal default; mixed evidence goes to HITL with both forms. Record analyst rationale and exact quotes.",
+  "stoppingRule": "18 planned evaluations; no automatic repair/retry or extra draws to get a desired result.",
+  "readerPromptSha256": "66d0dce810340ec4e90d2f972c0d76764b3d84fca2c1ef883edde221c802d5da",
+  "writingPromptSha256": "ed8a2c206afc8f752037c735a9da685e943132a25788e43be7435accc342a66c",
+  "hypotheses": [
+    {
+      "id": "H10",
+      "statement": "How much would it help may make the value question more salient than Would it be helpful.",
+      "evidence": "Compare reader reactions/next questions with identical if-clauses and offers; do not infer reply rates."
+    },
+    {
+      "id": "H11",
+      "statement": "How much may presuppose benefit or demand an estimate before enough information is available.",
+      "evidence": "Compare exact concerns in pain grounding, inferred friction and reader reaction; competing hypothesis to H10."
+    },
+    {
+      "id": "H12",
+      "statement": "How are you currently may be more answerable but feel administrative rather than problem-aware.",
+      "evidence": "Use as contextual control; its syntax differs beyond the prefix, so it is not a pure micro-wording effect."
+    },
+    {
+      "id": "H13",
+      "statement": "Wording effects may vary by task and simulated evaluations may vary on repetition.",
+      "evidence": "Repeat all9 cases with reversed input order. Each request is stateless; this is a reproducibility check, not proof of eliminating pairwise position bias."
+    }
+  ],
+  "mapping": [
+    {
+      "id": "Q06",
+      "sourceCase": "E01",
+      "condition": "how_currently",
+      "question": "How are you currently answering routine withdrawal-status questions without drafting each reply from scratch?",
+      "emailSha256": "10527fe749e5929b91e77a95e8b6a0e10e4c3dba05ba8610aca42aba307ad3fb"
+    },
+    {
+      "id": "Q02",
+      "sourceCase": "E01",
+      "condition": "would_help",
+      "question": "Would it be helpful if your agents could answer routine withdrawal-status questions without drafting each reply from scratch?",
+      "emailSha256": "ef02f5b08b582df1cf0f842978739b5db487e25fee70bcc3fe7291583fa06881"
+    },
+    {
+      "id": "Q09",
+      "sourceCase": "E01",
+      "condition": "how_much_help",
+      "question": "How much would it help if your agents could answer routine withdrawal-status questions without drafting each reply from scratch?",
+      "emailSha256": "a0f87e3dcd1146528f05cf773c71b442459e7d255bda00d0ca71deace95a4d57"
+    },
+    {
+      "id": "Q01",
+      "sourceCase": "E03",
+      "condition": "how_currently",
+      "question": "How are you currently answering partner integration questions without drafting each routine reply from scratch?",
+      "emailSha256": "5ac8acaf11771f0bb9524d4938133b4a53587fc8e05b18215fb5eda7c29b4ce9"
+    },
+    {
+      "id": "Q08",
+      "sourceCase": "E03",
+      "condition": "would_help",
+      "question": "Would it be helpful if your team could answer routine partner integration questions without drafting each reply from scratch?",
+      "emailSha256": "5fa81e03e72172ff6ad330f16b68146984677b38c6f388c48300feba8bdaefcb"
+    },
+    {
+      "id": "Q04",
+      "sourceCase": "E03",
+      "condition": "how_much_help",
+      "question": "How much would it help if your team could answer routine partner integration questions without drafting each reply from scratch?",
+      "emailSha256": "8fa375d368f62304d64349f42f03604d41a13fd2fd71b67cf773a13ca2c7c1ec"
+    },
+    {
+      "id": "Q07",
+      "sourceCase": "E07",
+      "condition": "how_currently",
+      "question": "How are you currently answering routine document questions while reviewers stay focused on KYC and risk decisions?",
+      "emailSha256": "9dc4451e6febccae1fe198a8ecdd64c24de8a259fe9b0b19af88e1764cfbc37f"
+    },
+    {
+      "id": "Q03",
+      "sourceCase": "E07",
+      "condition": "would_help",
+      "question": "Would it be helpful if your team could answer routine document questions while reviewers stay focused on KYC and risk decisions?",
+      "emailSha256": "f8b911736a0db61cbaebe080ea4453cf64d7654ea7955e7f2bde22bdedd56b03"
+    },
+    {
+      "id": "Q05",
+      "sourceCase": "E07",
+      "condition": "how_much_help",
+      "question": "How much would it help if your team could answer routine document questions while reviewers stay focused on KYC and risk decisions?",
+      "emailSha256": "a33d45687d131f23535a048cb953400384b87d5e039a84a78cd3ee650c5a331a"
+    }
+  ],
+  "amendments": [
+    {
+      "at": "2026-12-05T17:31:52.945567+00:00",
+      "beforeExperimentCalls": true,
+      "reason": "User added sentence-level simulated reactions, HITL-style concerns and exact known-negative evaluator regression. Freeze expanded evaluator version4 before trials."
+    },
+    {
+      "at": "2026-12-05T17:32:59.325180+00:00",
+      "beforeExperimentCalls": true,
+      "reason": "Negative controls exposed missed company-summary label and overlapping issue categories. Explicit multi-label definitions added; required labels unchanged; failed run retained."
+    }
+  ]
+}

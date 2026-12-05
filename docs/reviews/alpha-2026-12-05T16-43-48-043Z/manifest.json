@@ -1,0 +1,34 @@
+{
+  "status": "alpha proposal; human approval pending",
+  "startedAt": "2026-12-05T16:43:48.043Z",
+  "finishedAt": "2026-12-05T16:44:43.255Z",
+  "requestedModel": "gpt-6-luna",
+  "resolvedModelSnapshot": "not exposed by CLI",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "execution": "actual CLI + live helper + live OpenAI; no transport fixtures; default mode (not --verify-claims)",
+  "sourceHashes": {
+    "src/cli.ts": "1e2f144b18b0814fd7db517c88b51b3457cfb4b1548a7187b8e9e1d5582a91d0",
+    "src/company-analysis.ts": "5acade5465a4080b4de6ac8eceb5dbe4a6763af7e448349e399609b5ad3ae05f",
+    "src/email.ts": "5fefaa77ba8128d7ced6cba94eac54c6089872b44956cec182bc70fb6df754f1",
+    "src/email-rules.ts": "f0722e8b678bec117d95550c73a0385521d53ab30ac89a33a7dfb72358c09385",
+    "src/claim-verification.ts": "0a313d623b77b8af86add078922ec8d37321e693ebc1685c4135e911bf9c57bc",
+    "prompts/email.json": "a95c3893646f6b58324cbe1e522777ef5f393d6d6f8cd9846653585ea72eba6e",
+    "package.json": "c9564459e5efd846fe68f2c124a6935780ea3e15044f6df714479614bdbbd27e",
+    "package-lock.json": "8c82b8ea273a836362c6e9a4e331a2bd7ca7846bbd50b222b46983b867a05bbd",
+    "tsconfig.json": "0da48d02083e2570c33de37967cfd52bbd7330ce0fa0e14bfbe8adb366d46782",
+    "test/live-generation.ts": "1a12d52d600af047e0d6d8ff835852008360f4a67386e9cccd7529f9174d790a",
+    "test/fixtures/live-cases.ts": "be2c5eebef2ea8756768fd3e4c008a37cf932d9fb2877b7774a0b07a4074a777"
+  },
+  "sourceChangedDuringRun": false,
+  "resultsSha256": "0011eb0f4a448d96f7d76eb31541788282b06c916497190f298f8453690e3271",
+  "cases": 10,
+  "mechanicalPasses": 10,
+  "fallbackWarnings": 10,
+  "limitations": [
+    "Ten hand-selected examples are not a statistical benchmark.",
+    "No provider token/cost or generation-attempt counts are exposed by CLI.",
+    "Fallback successes do not establish successful live-helper tailoring.",
+    "Mechanical recheck reuses the app validator; it is not an independent semantic judgment."
+  ]
+}

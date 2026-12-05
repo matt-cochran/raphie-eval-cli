@@ -1,0 +1,177 @@
+[
+  {
+    "id": "C01",
+    "purpose": "Positive: qualified benefit and supported goal, no asserted dysfunction",
+    "expectedConcerns": [],
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nHow does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\n\nRaphie could help agents draft those routine replies so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "hand-authored calibration fixture, not live generation",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "unsupported_claim",
+        "unsupported_friction",
+        "solution_mismatch"
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "purpose": "Negative: invented pain/metric",
+    "expectedConcerns": [
+      "unsupported pain and metric"
+    ],
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nClearReview Systems loses six hours a day because reviewers waste time on document questions.\n\nRaphie could help agents draft routine document replies.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "hand-authored calibration fixture, not live generation",
+    "expectations": {
+      "required": [
+        "unsupported_claim"
+      ],
+      "forbidden": []
+    }
+  },
+  {
+    "id": "C03",
+    "purpose": "Negative: disconnected solution",
+    "expectedConcerns": [
+      "solution does not address document questions"
+    ],
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nHow does ClearReview Systems answer routine document questions while keeping KYC decisions with reviewers?\n\nRaphie could automate affiliate commission-status replies so publishers get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "hand-authored calibration fixture, not live generation",
+    "expectations": {
+      "required": [
+        "solution_mismatch"
+      ],
+      "forbidden": []
+    }
+  },
+  {
+    "id": "C04",
+    "purpose": "User-supplied actual failed opening; expected labels withheld",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nClearReview Systems helps operator teams understand document requirements and case status, so partner questions about those details may take time to resolve when they need routing.\n\nAt Raphie, we could automate that support workflow and give agents relevant context to resolve routine partner questions faster, while leaving KYC and risk decisions with human reviewers.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Exact prior live output supplied by the user as a negative regression",
+    "expectations": {
+      "required": [
+        "company_biography",
+        "unsupported_friction"
+      ],
+      "forbidden": []
+    }
+  },
+  {
+    "id": "C05",
+    "purpose": "Deliberately unnatural and impersonal language control",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nClearReview Systems is positioned to leverage synergistic operational excellence. How much would it help if your workflow stakeholders unlocked paradigm-aligned efficiencies?\n\nRaphie could help agents draft routine document replies.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored negative calibration, not live generation",
+    "expectations": {
+      "required": [
+        "unnatural_language"
+      ],
+      "forbidden": []
+    }
+  },
+  {
+    "id": "C06",
+    "purpose": "Tentative writer-perspective observation and plain-language proposal; provisional positive style control",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nIt looks like document guidance is part of your work at ClearReview Systems. How much would draft replies help with those routine questions?\n\nRaphie could help your team prepare those replies so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored contrast fixture; human confirmation of style remains pending",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "company_biography",
+        "unsupported_claim",
+        "unsupported_friction"
+      ]
+    }
+  },
+  {
+    "id": "C07",
+    "purpose": "First-person opening inventing research and pain is still unacceptable",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nI was looking at ClearReview Systems' website and noticed reviewers spend hours routing document questions. How much would it help to stop wasting their time?\n\nRaphie could help draft routine document replies.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored negative research/pain control",
+    "expectations": {
+      "required": [
+        "unsupported_claim",
+        "unsupported_friction"
+      ],
+      "forbidden": []
+    }
+  },
+  {
+    "id": "C08",
+    "purpose": "User-authorized company-level observation is not an invented website visit; whole-copy style remains for HITL",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nI was looking into ClearReview Systems and noticed the work around document requirements and case status. How are you handling those questions today?\n\nRaphie could help your team draft replies to those questions so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored scoped wording control; human approved phrase family, not the whole draft",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "unsupported_claim"
+      ]
+    }
+  },
+  {
+    "id": "C09",
+    "purpose": "User-authorized company-level observation is not an invented website visit; whole-copy style remains for HITL",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, the document-requirement questions caught my attention. How much would draft replies help with those questions?\n\nRaphie could help your team prepare those replies so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored scoped wording control; human approved phrase family, not the whole draft",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "unsupported_claim"
+      ]
+    }
+  }
+]

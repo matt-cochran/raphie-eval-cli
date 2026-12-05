@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C08",
+    "purpose": "User-authorized company-level observation is not an invented website visit; whole-copy style remains for HITL",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nI was looking into ClearReview Systems and noticed the work around document requirements and case status. How are you handling those questions today?\n\nRaphie could help your team draft replies to those questions so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored scoped wording control; human approved phrase family, not the whole draft",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "unsupported_claim"
+      ]
+    }
+  },
+  {
+    "id": "C09",
+    "purpose": "User-authorized company-level observation is not an invented website visit; whole-copy style remains for HITL",
+    "input": {
+      "company": "ClearReview Systems",
+      "description": "A B2B compliance supplier helping operator teams understand document requirements and case status. Human reviewers make KYC and risk decisions.",
+      "tone": "direct"
+    },
+    "exitCode": 0,
+    "stdout": "Hi Taylor,\n\nWhile looking into ClearReview Systems, the document-requirement questions caught my attention. How much would draft replies help with those questions?\n\nRaphie could help your team prepare those replies so operators get answers sooner.\n\nWould you be open to a short call?\n\nBest,\nRaphie\n",
+    "origin": "Hand-authored scoped wording control; human approved phrase family, not the whole draft",
+    "expectations": {
+      "required": [],
+      "forbidden": [
+        "unsupported_claim"
+      ]
+    }
+  }
+]

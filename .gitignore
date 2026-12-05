@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+
+
+# TypeScript build output and incremental compiler state
+/dist/
+/build/
+*.tsbuildinfo
+
+# Local tool caches and test artifacts
+.cache/
+.nyc_output/
+
+# Operating system files
+.DS_Store
+Thumbs.db

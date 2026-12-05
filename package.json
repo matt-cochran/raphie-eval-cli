@@ -1,0 +1,28 @@
+{
+  "name": "raphie-eval-cli",
+  "version": "1.0.0",
+  "description": "Confidence-aware Raphie outreach CLI with deterministic email constraints",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx src/cli.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run typecheck && npm test",
+    "evaluate": "node --import tsx --test --test-name-pattern=\"offline rubric\" test/email.test.ts",
+    "coverage": "node --import tsx --experimental-test-coverage --test-coverage-include=\"src/**/*.ts\" --test test/*.test.ts",
+    "test:live": "node --env-file-if-exists=.env --import tsx test/live-generation.ts",
+    "evaluate:reader": "node --env-file-if-exists=.env --import tsx test/reader-evaluation.ts"
+  },
+  "dependencies": {
+    "openai": "^7.71.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
